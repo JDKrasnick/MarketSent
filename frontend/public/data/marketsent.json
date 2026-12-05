@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T07:52:54.671471Z",
+  "generated_at": "2026-12-05T20:33:36.436518Z",
   "sources": [
     {
       "id": "reddit",
@@ -15,7 +15,7 @@
       "name": "Google News",
       "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-05T07:52:54.671471Z"
+      "updated_at": "2026-12-05T20:33:36.436518Z"
     }
   ],
   "count": 197,
@@ -36,6 +36,40 @@
       "negative": 0.796169,
       "neutral": 0.082802,
       "confidence": 0.796169
+    },
+    {
+      "postid": 55406223664008,
+      "text": "U.S. Stocks Rise on Continued AI Strength - WSJ",
+      "post_text": "U.S. Stocks Rise on Continued AI Strength WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-05",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5",
+      "tickers": "",
+      "positive": 0.972518,
+      "negative": 0.011961,
+      "neutral": 0.015521,
+      "confidence": 0.972518
+    },
+    {
+      "postid": 49336236236127,
+      "text": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
+      "post_text": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound Reuters",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-05",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+      "tickers": "",
+      "positive": 0.47923,
+      "negative": 0.027295,
+      "neutral": 0.493475,
+      "confidence": 0.493475
     },
     {
       "postid": 28091586545510,
@@ -123,23 +157,6 @@
       "confidence": 0.88871
     },
     {
-      "postid": 178668215320703,
-      "text": "Why AI’s Threat to Encryption Is Good News for Cybersecurity Stocks - Morningstar",
-      "post_text": "Why AI’s Threat to Encryption Is Good News for Cybersecurity Stocks Morningstar",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-04",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Morningstar",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeDJYWWlpYlRxTGVKamVOc1k1SC1Gb1E1RXFRajlBWjB2OURJLXE4T0gyYVRWa1Rrcll3U2ZhVXJnbEgtMS1lUUZLbjhYWVA5akxRbHJ0WXJQek9iejZ4bXBiREMxOGNxNkx2Y2Q4bTF5bFl2QWhZU2Fsb0ZHWVg2X0pVVF84R18yXzlheFV5MVFIeUhWbHFUUmtKR0YxUVZuWmRkUEt3?oc=5",
-      "tickers": "",
-      "positive": 0.752994,
-      "negative": 0.038145,
-      "neutral": 0.208861,
-      "confidence": 0.752994
-    },
-    {
       "postid": 162448763277465,
       "text": "International Earnings Are Broadening. Is Your Portfolio? - AllianceBernstein",
       "post_text": "International Earnings Are Broadening. Is Your Portfolio? AllianceBernstein",
@@ -157,9 +174,26 @@
       "confidence": 0.983634
     },
     {
+      "postid": 153671857615080,
+      "text": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout - Reuters",
+      "post_text": "FTSE 100 scales all-time high as defensive stocks cushion AI-led global tech rout Reuters",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-04",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWTM1UDRnQ1RFTkUyZ3pXNF85TWtvUzJwRUlFVTJzMWRzeV9iVXhnc2Y5US00bWUzZllOWGdfZ2hyTnZHT3c3MmtGaGVhajJoNWViTjVOLWxrR2dpYmNmeGNlX2dlWmNYbmNtN2ZtY1pGNXhzLUd3N1hTdlVmWE0teExkX1Ftb0xfNlRJRzhyZGpaMnFLR1h1RnRIckdFRjI3WmdETG9WbDZFazF6RTR0cjNhcGxrSlM5UmdsYm13?oc=5",
+      "tickers": "",
+      "positive": 0.934547,
+      "negative": 0.01277,
+      "neutral": 0.052683,
+      "confidence": 0.934547
+    },
+    {
       "postid": 152468191724514,
-      "text": "Major Tech Stocks Tumble Amid Nvidia Filing Delay And Poor Jobs Report - Forbes",
-      "post_text": "Major Tech Stocks Tumble Amid Nvidia Filing Delay And Poor Jobs Report Forbes",
+      "text": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report - Forbes",
+      "post_text": "Nvidia, Oracle And Other Tech Stocks Fall Sharply Amid Poor Jobs Report Forbes",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-04",
@@ -167,11 +201,11 @@
       "source_name": "Google News",
       "publisher": "Forbes",
       "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc1BSQnFCdF9ESHpUTExwdkxlRHZUNWhBZ3FGTmtRVnRwRE9KVzI3WjZPMU4xWWU3Q2RudjR0Yk42VEY5SFhEdFRDNVl3cTFQVmFhcWJ4aXdHbm1vZFVONFN3OGZPTG5vSmtjZkZ3UGVOdUhRekZHMWNDdmRqdHRGRUl5ZEhjQjYtRWtmeTVGZGVhMTg4SEpBV1R3RXVQSThLekNNaUtld0dnX04xQnE3Y1doUVRFUGs3WnoydXVIbDNMTnU2bEww?oc=5",
-      "tickers": "NVDA",
-      "positive": 0.032117,
-      "negative": 0.947511,
-      "neutral": 0.020373,
-      "confidence": 0.947511
+      "tickers": "NVDA,ORCL",
+      "positive": 0.039349,
+      "negative": 0.941886,
+      "neutral": 0.018764,
+      "confidence": 0.941886
     },
     {
       "postid": 149649528318767,
@@ -223,23 +257,6 @@
       "negative": 0.032527,
       "neutral": 0.170782,
       "confidence": 0.796691
-    },
-    {
-      "postid": 126781779354327,
-      "text": "Fed interest rate outlook set to test US stock market's rebound - Yahoo Finance",
-      "post_text": "Fed interest rate outlook set to test US stock market's rebound Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-04",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXkwTzhNWFJHTk0yYzdfbGxndHFoUVlrQkFhZVlzRXQzcTFINVp4c19DM1VtRVNzOFFOYUktbmN6Rk1Ea0trM3N1eWZqNTRsN2kxcmNkdko1R2E4V1RKRVFfTzJZbTEtc1VNdktfMkx6amUxUGRTTm4yQmZsTEtMWjlwcWJPakoydG1yWklubUNCamoyemFLeGlB?oc=5",
-      "tickers": "",
-      "positive": 0.199912,
-      "negative": 0.018169,
-      "neutral": 0.781919,
-      "confidence": 0.781919
     },
     {
       "postid": 126625962099394,
@@ -361,21 +378,21 @@
       "confidence": 0.915381
     },
     {
-      "postid": 68935101115730,
-      "text": "Nvidia Shares Lead Renewed Slide in Tech Shares - WSJ",
-      "post_text": "Nvidia Shares Lead Renewed Slide in Tech Shares WSJ",
+      "postid": 54866536782313,
+      "text": "COMMENTARY: Morning Bid: Stocks stumble near the finish line - Reuters",
+      "post_text": "COMMENTARY: Morning Bid: Stocks stumble near the finish line Reuters",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-04",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
-      "tickers": "NVDA",
-      "positive": 0.961469,
-      "negative": 0.013607,
-      "neutral": 0.024925,
-      "confidence": 0.961469
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaVNVZ3BOZ2JxX21pTmZrUTEzTmMwbU85VmVjSGRING9RWi1ET1pXR21qZDFvODdGUWl5X3ZLNFBUNjlScGN2eUpUb2F1ZkpDN3p2VDBIbzFlSFQyZVAwV1NGR0pHeFgzOWxBN2JhTC03Z3djZ080MHM2VXREZlA0cjN2Z1BSd0xDVkJaUFc3ZFhabmZueTBz?oc=5",
+      "tickers": "",
+      "positive": 0.031532,
+      "negative": 0.914634,
+      "neutral": 0.053834,
+      "confidence": 0.914634
     },
     {
       "postid": 52396206015286,
@@ -395,23 +412,6 @@
       "confidence": 0.912242
     },
     {
-      "postid": 48007071104593,
-      "text": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
-      "post_text": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap Bloomberg.com",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-04",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
-      "tickers": "",
-      "positive": 0.0254,
-      "negative": 0.898371,
-      "neutral": 0.076228,
-      "confidence": 0.898371
-    },
-    {
       "postid": 46346533967417,
       "text": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer - CNBC",
       "post_text": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer CNBC",
@@ -429,6 +429,23 @@
       "confidence": 0.797105
     },
     {
+      "postid": 44015673866979,
+      "text": "The Stock Market Is Doing Something It's Only Done Twice Since 1871. Should You Be Worried for 2027? - Nasdaq",
+      "post_text": "The Stock Market Is Doing Something It's Only Done Twice Since 1871. Should You Be Worried for 2027? Nasdaq",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-04",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPT25Nc3VlbHFrS1RpOFFZRzc3YkxPTTRucUFZdFFMNFYzQ1R2VEZQZ09sZ3VxclFrbjRjR1ZvU3RGWkNOY2V0amRpVjJpV1FESWNVek0tbm56bGFKLW9ZMlNBZGFPNVBoMENRTGloMFZkQnMxRFpSb1NoS2ZfY200ci1pb3dZRVR6NGFrOWZwaG1NVE1NLXBxcE4tNnoxQlhqZGtrekRHT1NkNkFvamFCMzVn?oc=5",
+      "tickers": "",
+      "positive": 0.004746,
+      "negative": 0.011673,
+      "neutral": 0.983581,
+      "confidence": 0.983581
+    },
+    {
       "postid": 39189121156717,
       "text": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer - CNBC",
       "post_text": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer CNBC",
@@ -444,23 +461,6 @@
       "negative": 0.895804,
       "neutral": 0.055176,
       "confidence": 0.895804
-    },
-    {
-      "postid": 4856024482482,
-      "text": "Stocks slip on Nvidia filing delay - Yahoo Finance",
-      "post_text": "Stocks slip on Nvidia filing delay Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-04",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSTc0WGg3VEo1dHVSdlBUSFFyNVFOOGQxelR1NTRpOVozSUloSlZUWmt1azlFSlk2VnlWRXVoYkQ5bzJyNTVJWERhb3RFTE5YNF9ibElXclJOR09OeDY2VHRHY2tUcnNxNWVRNFA3d01lZzhrT2ZmbWU2N1ZDUExZdk9MX3Z5MFJYSDhLa2VLOA?oc=5",
-      "tickers": "NVDA",
-      "positive": 0.026446,
-      "negative": 0.943882,
-      "neutral": 0.029672,
-      "confidence": 0.943882
     },
     {
       "postid": 278140023199019,
@@ -514,21 +514,21 @@
       "confidence": 0.705004
     },
     {
-      "postid": 258883278408301,
-      "text": "Amundi is bullish on China's economy, but wary of its stocks - Reuters",
-      "post_text": "Amundi is bullish on China's economy, but wary of its stocks Reuters",
+      "postid": 260772980179571,
+      "text": "RBC misses analysts’ Q4 earnings expectations due to lower capital markets profits - Yahoo! Finance Canada",
+      "post_text": "RBC misses analysts’ Q4 earnings expectations due to lower capital markets profits Yahoo! Finance Canada",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-03",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
+      "publisher": "Yahoo! Finance Canada",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMndpNzNoMThRR2lvVEV4bEhnVmJXNzU5Zmg1bEFiMlJOcXdZWnU0WEFUUHFwWUx5ZWxZeXVtYWl2MGotSTkxUHJOUTI5UzFkNnR3U3VCb2tKR2tFdzc5OTd4RW13cW5BeGU3Slp4cGpjNnhNS3ZpbXhwLVNFVk1nQTB5cENKV1k?oc=5",
       "tickers": "",
-      "positive": 0.196948,
-      "negative": 0.626463,
-      "neutral": 0.176589,
-      "confidence": 0.626463
+      "positive": 0.021844,
+      "negative": 0.946562,
+      "neutral": 0.031595,
+      "confidence": 0.946562
     },
     {
       "postid": 256299070420343,
@@ -582,21 +582,21 @@
       "confidence": 0.851965
     },
     {
-      "postid": 238456322734849,
-      "text": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers - MarketWatch",
-      "post_text": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers MarketWatch",
+      "postid": 248798020615937,
+      "text": "Billionaires plan to double down on moonshots and stocks: New UBS survey - CNBC",
+      "post_text": "Billionaires plan to double down on moonshots and stocks: New UBS survey CNBC",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-03",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "MarketWatch",
-      "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU3N2N3o2Ui1aNExSWEpBMC1NNE1wS2duMHRSUWtuOEZxSDMyWkEyUDBpaFdjTl9TblBfX0U0LU9MbGdhM2VteUNBWDhMT1pkdU51cHhFOGFoZ0dBWkI1RTRpeXB5OHBleUliNkx6NVpPbnlRLXVOTjFSR3h6X1hJLXE5U0pCVHlCTGk3VE1MSzZNNjdrLUp4elFNWVRFZTYwbkRUQ21ScXNHYUQ0RE9RcS14UGZEZ2tVQVlGdnFXV3o5Q0U?oc=5",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMy1yWURYdi1Qdncwclc0S3JHaVMxOXBYMHZQcEhlVlhMZmw4NnB3LTZ5bFc2NWlpT0RmeVFQZGhIWXB6bXdHN2ZLTlhlVmlfOEtMTmEyR1NpTGh3QVlSUlNDajhxd2x2T3pPY2JqeTNkcEgwa0tRT0M4ekpNT1dxQl9YSGczZlYzeFpHZjh6QmVScGdFUGVDQW5rTmIzb1XSAaQBQVVfeXFMTW5tc0ZBRHRlZWk3M0ZTMGQwSVZmd0dDelRUREVldmhzVERuZDkxb1BPa01pUDRnbE90ME8zaWRWclVnMGlJektZbmhRdE92S2FCdWN4bUZGLTdWd3BjbkdRN3IxUWt1RFF1TkFSTmVYZFIwTzR2WGg1ZTg3aVFVOWJaOG42MWMzekVfNTFyUWdfMjBoZWdMb1VwNm5mV2NEaXM4VlY?oc=5",
       "tickers": "",
-      "positive": 0.045144,
-      "negative": 0.940998,
-      "neutral": 0.013858,
-      "confidence": 0.940998
+      "positive": 0.570289,
+      "negative": 0.136574,
+      "neutral": 0.293137,
+      "confidence": 0.570289
     },
     {
       "postid": 233186917765031,
@@ -633,21 +633,55 @@
       "confidence": 0.95009
     },
     {
-      "postid": 204925929113792,
-      "text": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth - MarketWatch",
-      "post_text": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth MarketWatch",
+      "postid": 210770408682164,
+      "text": "Stocks rise, bitcoin tumbles on encryption worries - Reuters",
+      "post_text": "Stocks rise, bitcoin tumbles on encryption worries Reuters",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-03",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "MarketWatch",
-      "source_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc3pobzFVMnBvR0hZNXp5ZENoUjA4VEV5elJTT3ZEbXFVYVhaVWtySTFyVlhZZXZBeXhWNDF1V0ViSWNRaG00WEs5LVh1R2hDWW5SVWlTck9Gb2xSYW1zMTFpRGZkSFFtekttcjZxcXg3S0UxUm51V2NxTVV1b21hZlZGa3BPemVvakFVcVVBRWluTjdyYzRmQVZycUFYX0o3NjA4VjhfTnpwRlpZN3Y4RlVaUHphM2JSTDYw?oc=5",
-      "tickers": "CRM",
-      "positive": 0.024105,
-      "negative": 0.954817,
-      "neutral": 0.021078,
-      "confidence": 0.954817
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5",
+      "tickers": "",
+      "positive": 0.611186,
+      "negative": 0.313242,
+      "neutral": 0.075572,
+      "confidence": 0.611186
+    },
+    {
+      "postid": 210739015206190,
+      "text": "My Top 5 AI Stocks to Buy Before 2027 - The Motley Fool",
+      "post_text": "My Top 5 AI Stocks to Buy Before 2027 The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-03",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPV2pyWXJ3S3ZOS0QtQm1mdlZkei1ha1ZQTHdhMXpLbE5OVUhQWlU1ZkJmU3FfcUozWDlqTlItUzJ2eDgxNnFEY2VwcnVGT0hJTVd3VVpxOHJqSjA0SXlMbllpb0l5RUJoeERrV0pmek90TmVfZXhfbzJWQnJ4bjJKNW1fUHp1VUU?oc=5",
+      "tickers": "",
+      "positive": 0.079432,
+      "negative": 0.043443,
+      "neutral": 0.877126,
+      "confidence": 0.877126
+    },
+    {
+      "postid": 203271545630051,
+      "text": "E-mini Nasdaq-100 futures pare losses as chip stocks lag. - CME Group",
+      "post_text": "E-mini Nasdaq-100 futures pare losses as chip stocks lag. CME Group",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-03",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CME Group",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVzFkU1BjTGo2UnN2WFpSNHpSMExYVklQY1ZqcFVfT2ZVbnVlZ3RpYTRPSnpXZGlSUUV6YVdxSDYtRGYya1dOLXVieG9YN0lKRl9XR1ZlQUZGQ3pRRjRXb2lXZ3Z2SG1sS1hXbER3Vi00S0hRR1hKazVQaGFObHc0R2ZvdE9aQWJyajhQWElZeVlid2tycEg2eTFuVTV0YjZxc1JfaS1sb1cyLUpVa2lJZA?oc=5",
+      "tickers": "",
+      "positive": 0.023435,
+      "negative": 0.942457,
+      "neutral": 0.034108,
+      "confidence": 0.942457
     },
     {
       "postid": 201014499059920,
@@ -667,21 +701,21 @@
       "confidence": 0.972361
     },
     {
-      "postid": 188714614435964,
-      "text": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto - WSJ",
-      "post_text": "U.S. Stocks Mixed as Bitcoin Slides on Worries AI Could Crack Crypto WSJ",
+      "postid": 173296281273853,
+      "text": "Stocks Settle Mixed on Rotation Out of Tech - Nasdaq",
+      "post_text": "Stocks Settle Mixed on Rotation Out of Tech Nasdaq",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-03",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNG5rYjN4Yk5BNVFjc054LVkxQW5hT3ZCTzg4bkhLZ1J5bWNIdFJnTVlQY0NQMEVIbjU3UEpyQl9BZHpTWGdJTHg5UVFnekg2T0E5c0lEbENkM2VsWGoteElucWwtYUROeGk2Q1RuUFZDN1pjbDFVcGtmY2owRm83ZFczenRDZjF6bHBicnY5S2g1Y09NckZWUTFIN1ZmVzg?oc=5",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNRy1ocHFvUFkta2NfSjI4Q1owSWc5SENTUlV4ZkVmNGZLNThicWNNdHMwTnlUbEJ6Qmh1MTY0bExoSDBUSnlTWnpVclJNQUI1ZHhldEVSeU5XVU1pZW1jMWE1MFdpQUpZajVPTEg0REtvNXpnMkFjbQ?oc=5",
       "tickers": "",
-      "positive": 0.200919,
-      "negative": 0.599347,
-      "neutral": 0.199735,
-      "confidence": 0.599347
+      "positive": 0.81455,
+      "negative": 0.063005,
+      "neutral": 0.122445,
+      "confidence": 0.81455
     },
     {
       "postid": 155208966136704,
@@ -735,6 +769,23 @@
       "confidence": 0.635171
     },
     {
+      "postid": 126757624537235,
+      "text": "BRP Earnings: Although Demand Holds Firm, Tariffs and Rising Costs Set to Cap Full-Year Marks - Morningstar",
+      "post_text": "BRP Earnings: Although Demand Holds Firm, Tariffs and Rising Costs Set to Cap Full-Year Marks Morningstar",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-03",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Morningstar",
+      "source_url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGF0QVZqWkVCcnRIMUZYbDZlYmhNRlZRRlY0UFFEajZtRlVnQ3lablYyS0NiWnJYS2NfaWdfUENqaG9NbUYzbl8xeklyQXpQLWwzZmFUOTd0VXNSaTRuZ3MzZEZyTUMyWWM3am9Ha0ZraW1NeTFIVkpfR012ZUt5RlZ0YWNjdE1reThfWUx0T0lhYmZ5NGFCaE82MkttWXJHaFBJUW9JT1JFUFlpUWNLNU9mRVE3Q0JDMEttb2hUd1dwZWFmMWtz?oc=5",
+      "tickers": "",
+      "positive": 0.15113,
+      "negative": 0.086978,
+      "neutral": 0.761892,
+      "confidence": 0.761892
+    },
+    {
       "postid": 126195545379197,
       "text": "How Well Did You Follow the Stock Market This Year? Take Our Quiz - WSJ",
       "post_text": "How Well Did You Follow the Stock Market This Year? Take Our Quiz WSJ",
@@ -769,6 +820,23 @@
       "confidence": 0.876034
     },
     {
+      "postid": 71981534389645,
+      "text": "Not Just Tech: These 3 Companies Dominated Earnings Season - ETF Database",
+      "post_text": "Not Just Tech: These 3 Companies Dominated Earnings Season ETF Database",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-03",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "ETF Database",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjhlaHBXcmVmc1IxOTU2eXY5X2tYUlZ4cUVqZllLcko3Skl2NmFFRHBNajdRLXF3cHZJQTExMzBoSkg0YUdCNjZ0RUs1UkxPZmdOWDVYMUI3OGU1cEZzLW5kY0QzSWxjYzdWUUM2UWR5czdHQkd3NXhnbEZfb3R2bEhiTG9heXBYMHNvWVEwaWI?oc=5",
+      "tickers": "",
+      "positive": 0.043199,
+      "negative": 0.004494,
+      "neutral": 0.952307,
+      "confidence": 0.952307
+    },
+    {
       "postid": 59848904141824,
       "text": "Asia Stocks Get Tech Boost But Gains Look Fragile - WSJ",
       "post_text": "Asia Stocks Get Tech Boost But Gains Look Fragile WSJ",
@@ -801,6 +869,23 @@
       "negative": 0.026454,
       "neutral": 0.567167,
       "confidence": 0.567167
+    },
+    {
+      "postid": 48007071104593,
+      "text": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
+      "post_text": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap Bloomberg.com",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-03",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWNya1Q2QnhYYTBSbXZDYzgwQzA4YktTaktBSEQ2WEhsUEFMRGs0ZGcxRWhudzVvZ0NBeE1Pa1hhMnNlMzBUXzdVQUJFRXBab1E5TU1XSHVmVDdPRFFtSFdOUzhBaXotQ2lEVUJKZ1E1Mm04WkF0bnR1SC1WMURkZ3RVT0U2Q2NmYURIVjJSQU50Tm9Z?oc=5",
+      "tickers": "",
+      "positive": 0.0254,
+      "negative": 0.898371,
+      "neutral": 0.076228,
+      "confidence": 0.898371
     },
     {
       "postid": 47164897617056,
@@ -854,23 +939,6 @@
       "confidence": 0.947502
     },
     {
-      "postid": 41096522422600,
-      "text": "5 Undervalued Stocks With Massive Upside Potential Right Now - Yahoo Finance",
-      "post_text": "5 Undervalued Stocks With Massive Upside Potential Right Now Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-03",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnA1MmNYY3NZZVNQV3o1VkQxVjdCSVBydTBsUlhvSUhCREk1ZUlRRHdNdkZ1VlU0VGRTcUpyMUFtTExoSllmVkU1TnFaalRlLUhweFFFaW92TGE2ckthOEtLdDZ2enJvSFJmaDBkS2dkTUFqZzlld253Xzk4LXhNWlpmbDlhY0UwNFJzaVRZM0xPTGdLTWxONWdZZjBkVmR3X1E?oc=5",
-      "tickers": "",
-      "positive": 0.81204,
-      "negative": 0.045344,
-      "neutral": 0.142616,
-      "confidence": 0.81204
-    },
-    {
       "postid": 37033577927911,
       "text": "TD Bank Dividend Lifted as Quarterly Earnings Climb - WSJ",
       "post_text": "TD Bank Dividend Lifted as Quarterly Earnings Climb WSJ",
@@ -886,6 +954,23 @@
       "negative": 0.012909,
       "neutral": 0.014518,
       "confidence": 0.972573
+    },
+    {
+      "postid": 18353386815991,
+      "text": "5 Dividend Stocks Yielding 5%+ to Buy Now to Help You Hit Your 2027 Passive Income Goals - Nasdaq",
+      "post_text": "5 Dividend Stocks Yielding 5%+ to Buy Now to Help You Hit Your 2027 Passive Income Goals Nasdaq",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-03",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbWU2dTdXOGlqeTUyVXRKLXk1RFdNR2cwYVR1Sk9EQzh2NllSc2E5NkVvZWh4OHd0VVVCOS05TXlRclVfVjZBOERfYmNyTzNxa2k4Wk1LT2VZWWFIZHZURUN5OXNlYlBCMVpQam91clNaUmVIQnRJRVFJc25pTnR4d2FfeUUwblpMUlJKRlJ1YjFxVXlpTVZ5YTNuVDgxbC1tNGJueU5HbGpfWHdFZVF3VFlR?oc=5",
+      "tickers": "",
+      "positive": 0.027258,
+      "negative": 0.006646,
+      "neutral": 0.966096,
+      "confidence": 0.966096
     },
     {
       "postid": 10136659170176,
@@ -1007,21 +1092,21 @@
       "confidence": 0.539892
     },
     {
-      "postid": 145721739160373,
-      "text": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap - Bloomberg.com",
-      "post_text": "Stocks Churn on Bitcoin Rout as Nvidia Whipsaws: Markets Wrap Bloomberg.com",
+      "postid": 137982380769893,
+      "text": "10 Most Popular AI Stocks on Wall Street Right Now - Yahoo Finance",
+      "post_text": "10 Most Popular AI Stocks on Wall Street Right Now Yahoo Finance",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-02",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
-      "tickers": "NVDA",
-      "positive": 0.110928,
-      "negative": 0.040104,
-      "neutral": 0.848968,
-      "confidence": 0.848968
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYXpzX0tNX1dudXJsQjhBVlNRNnU0dFQ3LUl1N0RKSFRmTlUyZklMbXdhVnB6TUEtMjBISkI2eXg1SXlObGdMYTctdTJJYWQ0cktjSmRadHRLQjZfRHdUZ3NjaVdXc00ybHNBTDQzX3NlQmdLQ2s4VVJ3Y0lLRk9UbGJ1cVR3TFBIWjhLRmV0VXpkd1FI?oc=5",
+      "tickers": "",
+      "positive": 0.188087,
+      "negative": 0.016266,
+      "neutral": 0.795647,
+      "confidence": 0.795647
     },
     {
       "postid": 61400246133751,
@@ -1056,23 +1141,6 @@
       "negative": 0.004559,
       "neutral": 0.98657,
       "confidence": 0.98657
-    },
-    {
-      "postid": 21697672608761,
-      "text": "Tech Stocks Pare Losses After Huang’s Surprise Appearance - WSJ",
-      "post_text": "Tech Stocks Pare Losses After Huang’s Surprise Appearance WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-02",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVW5aekRMUENMWUlmdEhReTRoLUpJSjJSb0VRN0lXNW1yUnVYSWJnZlo2NXBQVTZ6bDVSNmw3b1lOWURDZDdieVZFZ3VhcHVFb3N0SWNwWnpwTDJxN1RUZVZRT19kbVZlaEQ1VVRSVFBXOURCaExhX1FFVmRDVE85U1V5VHY3SlEtRVpFUUJkQ09ZbXpKRkxvMlY0b0xQM2UtM0JHQkNSMWstQQ?oc=5",
-      "tickers": "",
-      "positive": 0.027899,
-      "negative": 0.946635,
-      "neutral": 0.025466,
-      "confidence": 0.946635
     },
     {
       "postid": 16417639114337,
@@ -1124,40 +1192,6 @@
       "negative": 0.01284,
       "neutral": 0.017737,
       "confidence": 0.969423
-    },
-    {
-      "postid": 239615492826338,
-      "text": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason - Yahoo Finance",
-      "post_text": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-01",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdHhSQ29SOHNqWG5xV1Eyb2ZubjhCSUZBQ2x3VEc0eHNiaFV6YVBuM0FTZDVfemtfMUM2NDU1djgxbXl4aE5XSk03Z0t3X05LTnN6Vi1YVF9aOTI2cXM3M1cwM185OFhaWl85N3l2NGtZajdIZGwxcE1GZU1YNEFNdmtsT0pxdVlPRkJPWWVieTFTM2ZtcFczbEln?oc=5",
-      "tickers": "ORCL",
-      "positive": 0.914409,
-      "negative": 0.033569,
-      "neutral": 0.052022,
-      "confidence": 0.914409
-    },
-    {
-      "postid": 239480761676900,
-      "text": "Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough - Barron's",
-      "post_text": "Why Quantum Stocks Aren’t Sweating Anthropic’s Encryption Breakthrough Barron's",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-01",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Barron's",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQVlxbmxldWdDVFlSRTM3S0pCbjh0M3dZdXhXTlBHcmc5dzNjLXppSzlXYy1lRnNfWGdBSzVBczFCVmJyQVBJdlZpSkczVUVEdWUtUm5oMFQtYlg0SFpwak1mREhNRlBfQkdZM3VFanN2NUFVSm1OWjdaZXpnOHNGdFpOSQ?oc=5",
-      "tickers": "",
-      "positive": 0.688368,
-      "negative": 0.039749,
-      "neutral": 0.271882,
-      "confidence": 0.688368
     },
     {
       "postid": 237274500299568,
@@ -1296,23 +1330,6 @@
       "confidence": 0.812427
     },
     {
-      "postid": 55406223664008,
-      "text": "U.S. Stocks Rise on Continued AI Strength - WSJ",
-      "post_text": "U.S. Stocks Rise on Continued AI Strength WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-01",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZXZIS3BYYkNMOENvVkJxTEJhdU9UckptVUxXdU1vdHBQOVFYTjk0Vk9mMXRGMXFpR3NfMVZxZlU4MDRaMGt5Tk5EbEpDRzJhcE9KYV9yNXp3VlI0UUV3MjdQYUNRYUIyallmQ1c0bjZuR0NnY2VILXd3ZDJxVTlLWFBMMjdDeFU2ckJKSQ?oc=5",
-      "tickers": "",
-      "positive": 0.972518,
-      "negative": 0.011961,
-      "neutral": 0.015521,
-      "confidence": 0.972518
-    },
-    {
       "postid": 53159635241347,
       "text": "5 Stocks to Buy Now, According to Wall Street Experts - Kiplinger",
       "post_text": "5 Stocks to Buy Now, According to Wall Street Experts Kiplinger",
@@ -1379,23 +1396,6 @@
       "negative": 0.151399,
       "neutral": 0.77729,
       "confidence": 0.77729
-    },
-    {
-      "postid": 275214133680410,
-      "text": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
-      "post_text": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 Reuters",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-11-30",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA?oc=5",
-      "tickers": "",
-      "positive": 0.018207,
-      "negative": 0.962718,
-      "neutral": 0.019075,
-      "confidence": 0.962718
     },
     {
       "postid": 262734069827231,
@@ -1568,6 +1568,23 @@
       "confidence": 0.799421
     },
     {
+      "postid": 87914730641679,
+      "text": "Why Fidelity isn't participating in a huge stock market change coming on Dec. 6 - Yahoo Finance",
+      "post_text": "Why Fidelity isn't participating in a huge stock market change coming on Dec. 6 Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-11-30",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTll3aHhVeUdCcWhVelNFdVJCb1BiWG9peDlKcWtOTWFFQWNMaGVWTm4tQXBoZkR4NjZWazh1TnRQRy1WbERiSmJXbDY3VmxBYmVmcWwwdGdldTREcFdkdnJGUnNKWk1XLU1aamtVVDE3b3ZwY3R2TGVzblh6R1RmSTNGUGhuN1ZHYk9kT0RWaTFZQkNReGphTV8yZF9yZDBQSUJZUHVhVGZlNG04dlhQcFZESnp0aVAyUG5IRkR5UUFaRTV2OFJTeVlCZlVTMUU?oc=5",
+      "tickers": "",
+      "positive": 0.194506,
+      "negative": 0.167751,
+      "neutral": 0.637743,
+      "confidence": 0.637743
+    },
+    {
       "postid": 62467079507488,
       "text": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat. - WSJ",
       "post_text": "The Dot-Com Crash Was Good for Housing Stocks. Investors Are Betting on a Repeat. WSJ",
@@ -1600,23 +1617,6 @@
       "negative": 0.016559,
       "neutral": 0.032353,
       "confidence": 0.951088
-    },
-    {
-      "postid": 56104785139252,
-      "text": "5 Stocks That Will Make You Rich in 10 Years - Yahoo Finance",
-      "post_text": "5 Stocks That Will Make You Rich in 10 Years Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-11-30",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSlljeWdzbGN1SzdWaDVOMkxxaE90M2xsc1FNLW1yODF5NXl5NWIyeHZlS3JjZjQ4VzRMcUhNQUI4RWRydGFkOUJYUVhqdzhJeXY2d05aMkFyTjlxYnJWTFFhQm1UN2xDTW9ZbkNkd3hVUl9xelkwaFlHeGtFWTJIcnROcGVHV2ZTVFk3T2ZKQmg?oc=5",
-      "tickers": "",
-      "positive": 0.024568,
-      "negative": 0.005318,
-      "neutral": 0.970114,
-      "confidence": 0.970114
     },
     {
       "postid": 46386201528697,
@@ -1687,6 +1687,23 @@
       "confidence": 0.545709
     },
     {
+      "postid": 86457544937742,
+      "text": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now - The Motley Fool",
+      "post_text": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-11-29",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3ZBQVdFVldGeVdhQ1cwVXdrWlZsZEl6Mkl0eHUxME45emthaUxYd2tFd19tRUlUOVh2MEVBUTVmTHVUc1ZuNE5zZjNxdVlibjBVcWJBc1lwUEJ3eFpnVlNvTkV6c1I4cFk1M0dyaEFXX21BYVJhWmExOTY3eVAzVWZxZi1HNzk3V0ZZM1JvdmpOSnJOQkxrRmlHVGNUVWxtaUlwbnEzdWpUMURtY1E?oc=5",
+      "tickers": "",
+      "positive": 0.605396,
+      "negative": 0.009505,
+      "neutral": 0.385098,
+      "confidence": 0.605396
+    },
+    {
       "postid": 75343304275165,
       "text": "What's behind the recent stock market swings, and what's coming next? - NPR",
       "post_text": "What's behind the recent stock market swings, and what's coming next? NPR",
@@ -1702,23 +1719,6 @@
       "negative": 0.01718,
       "neutral": 0.971891,
       "confidence": 0.971891
-    },
-    {
-      "postid": 188666018048612,
-      "text": "Americans Have More Riding on the Stock Market Than Ever | The 10-Point for Nov. 28 - WSJ",
-      "post_text": "Americans Have More Riding on the Stock Market Than Ever | The 10-Point for Nov. 28 WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-11-28",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGxvUnZ5ZzFjeGc0VkJSZDJaTlA3Rk9reGc4R01kYVVqa1Y5LWFfTjBKWHBqblpOU2hSbUhKUEgtTG5GSzNqRGRTZU9wSE1vTE9lT2R5V3pQY2VjTkVwQjlka3JiNC1qbFJ1WWkxZlRuc29xYUwyNmlMTUNzZXlCSHFhYm5lVmZKRnVyNV9ObHVRT1dRX3c?oc=5",
-      "tickers": "",
-      "positive": 0.490315,
-      "negative": 0.00934,
-      "neutral": 0.500345,
-      "confidence": 0.500345
     },
     {
       "postid": 246152955162323,
