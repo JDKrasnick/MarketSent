@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T17:11:42.502845Z",
+  "generated_at": "2026-12-19T21:23:09.537485Z",
   "sources": [
     {
       "id": "reddit",
@@ -15,7 +15,7 @@
       "name": "Google News",
       "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-19T17:11:42.502845Z"
+      "updated_at": "2026-12-19T21:23:09.537485Z"
     }
   ],
   "count": 197,
@@ -121,6 +121,23 @@
       "negative": 0.006449,
       "neutral": 0.985018,
       "confidence": 0.985018
+    },
+    {
+      "postid": 155208966136704,
+      "text": "Earnings Calendar and Analysis for This Week - Yahoo Finance",
+      "post_text": "Earnings Calendar and Analysis for This Week Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-18",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5",
+      "tickers": "",
+      "positive": 0.005353,
+      "negative": 0.00876,
+      "neutral": 0.985887,
+      "confidence": 0.985887
     },
     {
       "postid": 133801922157781,
@@ -396,20 +413,20 @@
     },
     {
       "postid": 231425472379989,
-      "text": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
-      "post_text": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap Bloomberg",
+      "text": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
+      "post_text": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-17",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlByQXJJMFA5akZNRFMtdTQ4WGhFRW84anJuYmE4UmowbjZrb0R1bi1xN0RuVG1Na0tYcU5SUHhjRjdVaXRxSUxkZEVjVllnWVRmQnVuczhwM1dXNWtmZUduWTFpVXNWNGpndDB2UlZydGRCWTFPLS11Q196c3RnQ1pJeG1aMVBJdTd1cHY1NFVlREI5?oc=5",
       "tickers": "MU",
-      "positive": 0.073378,
-      "negative": 0.883242,
-      "neutral": 0.04338,
-      "confidence": 0.883242
+      "positive": 0.070641,
+      "negative": 0.895037,
+      "neutral": 0.034322,
+      "confidence": 0.895037
     },
     {
       "postid": 222696574644787,
@@ -444,23 +461,6 @@
       "negative": 0.030489,
       "neutral": 0.041025,
       "confidence": 0.928486
-    },
-    {
-      "postid": 215624270406693,
-      "text": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up - CNBC",
-      "post_text": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-17",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5",
-      "tickers": "",
-      "positive": 0.114883,
-      "negative": 0.006432,
-      "neutral": 0.878685,
-      "confidence": 0.878685
     },
     {
       "postid": 194357120030444,
@@ -854,21 +854,21 @@
       "confidence": 0.693164
     },
     {
-      "postid": 155208966136704,
-      "text": "Earnings Calendar and Analysis for This Week - Yahoo Finance",
-      "post_text": "Earnings Calendar and Analysis for This Week Yahoo Finance",
+      "postid": 126885926530682,
+      "text": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives - The Motley Fool",
+      "post_text": "A Once-in-a-Decade Opportunity: 3 AI Stocks to Buy Before 2027 Arrives The Motley Fool",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-16",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNjVydm5SNGhWOWZpYzloaXdPYlFsR0J1RUU1NHZfNWI5ekpMRUxRSDFPZXFta3JoaTh3WEl5X0FZNEd3Z29lLTBHem1VdVRGMzUtTmZoQ2o5SElmcGYxa3VBWFVIQVlud0FBUWYwMDZ3cVgwY01zeG5WM1JaWEExdFZ2eTNBZVNJZ2dSWkdkczY5ampKdk9vb1dqN1dnQ0JmUXBLcV9HTl92Mk56b2FvWnRn?oc=5",
       "tickers": "",
-      "positive": 0.005353,
-      "negative": 0.00876,
-      "neutral": 0.985887,
-      "confidence": 0.985887
+      "positive": 0.02258,
+      "negative": 0.01704,
+      "neutral": 0.96038,
+      "confidence": 0.96038
     },
     {
       "postid": 121143044634383,
@@ -922,6 +922,23 @@
       "confidence": 0.906664
     },
     {
+      "postid": 41950268835420,
+      "text": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move - WSJ",
+      "post_text": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-16",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
+      "tickers": "",
+      "positive": 0.136247,
+      "negative": 0.082814,
+      "neutral": 0.780939,
+      "confidence": 0.780939
+    },
+    {
       "postid": 22608120760223,
       "text": "Why nobody wants luxury stocks this Christmas - The Economist",
       "post_text": "Why nobody wants luxury stocks this Christmas The Economist",
@@ -940,37 +957,37 @@
     },
     {
       "postid": 18656496699149,
-      "text": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg",
-      "post_text": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap Bloomberg",
+      "text": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
+      "post_text": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-16",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
       "tickers": "",
-      "positive": 0.67886,
-      "negative": 0.022604,
-      "neutral": 0.298536,
-      "confidence": 0.67886
+      "positive": 0.678096,
+      "negative": 0.025461,
+      "neutral": 0.296443,
+      "confidence": 0.678096
     },
     {
       "postid": 262429449467089,
-      "text": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg",
-      "post_text": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap Bloomberg",
+      "text": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
+      "post_text": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-15",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
       "tickers": "ORCL",
-      "positive": 0.849167,
-      "negative": 0.076796,
-      "neutral": 0.074036,
-      "confidence": 0.849167
+      "positive": 0.917946,
+      "negative": 0.046894,
+      "neutral": 0.03516,
+      "confidence": 0.917946
     },
     {
       "postid": 233204914673568,
@@ -1552,20 +1569,20 @@
     },
     {
       "postid": 60382589611761,
-      "text": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg",
-      "post_text": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap Bloomberg",
+      "text": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg.com",
+      "post_text": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-14",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSGJWaFlfSjlQMFEyUGNXM0tjTl9td1BVNUxaem1HUUN3dEt2QzVkbUEzUXRobFc0eUxTeWVYcVNydjdLSkRLWVFEX01NdjgwQXh1SHBqc21iOHlwOHRneWw5UEpfLTVBME15Tnd3dm1Ic1pqaUhmWGpqUU9lQkdiV2hoRWhFS0xVN3RkYjItTGpfamw4?oc=5",
       "tickers": "",
-      "positive": 0.927774,
-      "negative": 0.026306,
-      "neutral": 0.04592,
-      "confidence": 0.927774
+      "positive": 0.95333,
+      "negative": 0.019764,
+      "neutral": 0.026906,
+      "confidence": 0.95333
     },
     {
       "postid": 50878865100744,
@@ -1637,20 +1654,20 @@
     },
     {
       "postid": 202052253268542,
-      "text": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound - Bloomberg",
-      "post_text": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound Bloomberg",
+      "text": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound - Bloomberg.com",
+      "post_text": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-13",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Bloomberg",
+      "publisher": "Bloomberg.com",
       "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejJ2VlRkdWVnVWE5MnFzR2dYZ2JMOFFzVk5Qc0hhZE9kWnNiYmRtVHF6MGpsVnVjdHFHSU0xc0s2U3h3NHZZUXA2Tk4wb3FpTEQtUEF4T0pKUWVleTAxb3lnSUhDVWRvdmRpbE1TWkFIaDRnRTljRE1qWWpfbm90NF84SGJuWGMycGN4Y3BrV21hNE1rWGdmOS1oUzd1dUlIdFBnbE9Ia1VMV19EeFF0WEpB?oc=5",
       "tickers": "",
-      "positive": 0.051554,
-      "negative": 0.853654,
-      "neutral": 0.094792,
-      "confidence": 0.853654
+      "positive": 0.044838,
+      "negative": 0.873766,
+      "neutral": 0.081396,
+      "confidence": 0.873766
     },
     {
       "postid": 195901838093042,
@@ -1702,23 +1719,6 @@
       "negative": 0.655961,
       "neutral": 0.16903,
       "confidence": 0.655961
-    },
-    {
-      "postid": 130065581645089,
-      "text": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy - Bloomberg",
-      "post_text": "Plunging Bank Stocks Are a Dangerous Sign for Market and Economy Bloomberg",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-12",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Bloomberg",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
-      "tickers": "",
-      "positive": 0.030776,
-      "negative": 0.762822,
-      "neutral": 0.206402,
-      "confidence": 0.762822
     },
     {
       "postid": 246152955162323,
