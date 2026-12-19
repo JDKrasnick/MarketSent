@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T12:16:28.210179Z",
+  "generated_at": "2026-12-19T17:11:42.502845Z",
   "sources": [
     {
       "id": "reddit",
@@ -15,7 +15,7 @@
       "name": "Google News",
       "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-19T12:16:28.210179Z"
+      "updated_at": "2026-12-19T17:11:42.502845Z"
     }
   ],
   "count": 197,
@@ -36,6 +36,57 @@
       "negative": 0.945337,
       "neutral": 0.017795,
       "confidence": 0.945337
+    },
+    {
+      "postid": 151505457119171,
+      "text": "Would-Be Retirees Find Themselves Overexposed to Stocks - WSJ",
+      "post_text": "Would-Be Retirees Find Themselves Overexposed to Stocks WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-19",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYzlBaTEyQUQ4TWgxNTRQOFVERXl1WFE2YWZuZHBLb0VjSG5SNUdVSDRhV2YxY0paczFNNG9CZFpTdS1hUzc0cnYtYVc5WE9FUEhsTl9MNTltQTB6bTdHNHpZVFZBZlBQSDFfYl9MY1ZPLVMwWFdoX2dVN3BFMkdFcVdyTXlEZ0h0bHc?oc=5",
+      "tickers": "",
+      "positive": 0.053636,
+      "negative": 0.047076,
+      "neutral": 0.899289,
+      "confidence": 0.899289
+    },
+    {
+      "postid": 85073114758139,
+      "text": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue - WSJ",
+      "post_text": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-19",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejI3RFBKUDZjMkRTZDF3SklSV29JcXZoR2hQcTRoejFwMmpDbHVzZ3FDTnkyOXBxbnZHTWJjSlJnRXA4cC1Ma3RUR2huN2U1NWpIdEw2MFVVcXEybHR5Z1E0Y0wzcDNscHNKdmpPWndwdFRSLVByM2NXRWtXX1pTOTZXYm8wV2x6b0lKVFlFSGZnRUFQalZjOHU1TTUzNWRsWVZRRnpLNHE5dHhMQjlr?oc=5",
+      "tickers": "",
+      "positive": 0.972168,
+      "negative": 0.012234,
+      "neutral": 0.015598,
+      "confidence": 0.972168
+    },
+    {
+      "postid": 24473262264126,
+      "text": "Investor Focus: Bank of England Wrongfoots Markets, UK Stocks in 2027, and Why One Fund Manager Sold Nvidia - Morningstar",
+      "post_text": "Investor Focus: Bank of England Wrongfoots Markets, UK Stocks in 2027, and Why One Fund Manager Sold Nvidia Morningstar",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-19",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Morningstar",
+      "source_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORmVaaVozUVlWTmt4MVRpdndUUmZ1LWJtc25zV09IdFlSS2l3OG9kMFZUUlZhdjNzcHM1ak9MbHdHRmZKUUhRZWxzUHJRQnMzLXRsQ1Bhb0dDV255TFdUNG9SbWtMcnpZem14bmVvWEphdUx5RWNhWFozUjFOSldXYzR2cVdINVhxRXhuSDZIZTdNZkNBZWJ6dDBuN2dGZjlIc3d3cWVEZ05oQ25QM2FUcUdqVXUzUXZnZFg3SC0yWWRMRDB0dEE4OUgzTmtfLXF0YThnc1R3?oc=5",
+      "tickers": "NVDA",
+      "positive": 0.006321,
+      "negative": 0.008127,
+      "neutral": 0.985552,
+      "confidence": 0.985552
     },
     {
       "postid": 255912509086640,
@@ -89,9 +140,26 @@
       "confidence": 0.953014
     },
     {
+      "postid": 108109037480471,
+      "text": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification - Reuters",
+      "post_text": "Cannabis stocks drop as DEA judge urges recreational marijuana to remain in same classification Reuters",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-18",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON0pfUzQyOFdPaC0tS3BxeHRjbVBjU09mdTg1N2pOVE1WT2w3VTZnTjdyOGxyNG1tOW1IQ3ZPVG1BOTFHNjJlRjdXeHpRbUxpaXFDaEJEdFVJOTFlN0w1bjg1WkxBR2otWFhTS3F4ZFNFWkowSWFOd1EzT3FXNExfTDl0UnM3UmRzYlpYdVVxS2l5ZHI2ajVwdlBmOUNobnpJV0tJUlJ0VGc5SURBNzE5MURScWktaTB4aUM3QVhueUJ2UQ?oc=5",
+      "tickers": "",
+      "positive": 0.019412,
+      "negative": 0.795717,
+      "neutral": 0.184872,
+      "confidence": 0.795717
+    },
+    {
       "postid": 100450109869257,
-      "text": "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
-      "post_text": "The stock market just staged a monster rally. Don't believe the hype Yahoo Finance",
+      "text": "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
+      "post_text": "The stock market just staged a monster rally. Don't believe the hype. Yahoo Finance",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-18",
@@ -100,10 +168,10 @@
       "publisher": "Yahoo Finance",
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEN1RWdCTWhNX0ExQU1vMWkwM0pxR1dsQjJGU0NiOXJsV3BHblJPMmRTTkZkNnZtTWUzRWwzbjVWc2NSQkNUbk4tSmRrdkFnNkttUGplRDRXNFNnd1pfTXE2V2VidG5ha3I3QVN2SG45bWxxWGNKMHVDbjVCMEk5QnJ5dkw5cW9MdDFMd1NicHVfT3ZTQjhKQmFDZTN4WGVNX0M3aWUwZEtxeW4wX3lWd1BTTW5wcWNUOXZxb3YxWkg?oc=5",
       "tickers": "",
-      "positive": 0.168556,
-      "negative": 0.021184,
-      "neutral": 0.81026,
-      "confidence": 0.81026
+      "positive": 0.052632,
+      "negative": 0.022545,
+      "neutral": 0.924823,
+      "confidence": 0.924823
     },
     {
       "postid": 97027860055399,
@@ -155,23 +223,6 @@
       "negative": 0.268964,
       "neutral": 0.32222,
       "confidence": 0.408816
-    },
-    {
-      "postid": 60386882180274,
-      "text": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further - Yahoo Finance",
-      "post_text": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMkR3VlYwTk1wbkpJR19qWFlNUHE0NkUzVkxYU0NacVlrdWJJV2hIUlNGamNCWmEzZFNKMGd5T3dIcGVXSVJOWlZjeEhLa21LMjZObFB0V3NsZmczQTBJQUJXUkFnT1Ywd1N2YWxIWjZkc3A0Yl9jZXpSOUNKVW9XNXJZcmJCNE53aThXR3F2Tm4zZFo2ZGZ0ZURNcWRxeENEQmRrdThvTko2MFBIWHY3bm81TlR5SGVxZWtXNUQ4eVRaVXN1TWJ6cGJJX0VjOV8zbVFoRUN3NGtxUjNwVWo4VGYzaw?oc=5",
-      "tickers": "NKE",
-      "positive": 0.024477,
-      "negative": 0.950412,
-      "neutral": 0.025111,
-      "confidence": 0.950412
     },
     {
       "postid": 52574238892869,
@@ -378,6 +429,40 @@
       "confidence": 0.611781
     },
     {
+      "postid": 222436599646845,
+      "text": "Tech Stocks Soar as Investors Rush Back in to AI - WSJ",
+      "post_text": "Tech Stocks Soar as Investors Rush Back in to AI WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-17",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWEdvR1cwdTB2S0UyUVBseUY1NlhTWkNDMG9veVZvUHBScUs3Qi1CZURMVkFRUGVIUVlNQm9qVFp3LXB1QWZtRFdKZXZKZHhLZURJUkczWmJLRGo2NUt3QUpVdlBBWmFiNmwySGFPVmN2TTY4a0dGNmJUeEVqTkVXX01UdUcxckZ1VlFQM3dTR2VwdkRvbE53?oc=5",
+      "tickers": "",
+      "positive": 0.928486,
+      "negative": 0.030489,
+      "neutral": 0.041025,
+      "confidence": 0.928486
+    },
+    {
+      "postid": 215624270406693,
+      "text": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up - CNBC",
+      "post_text": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up CNBC",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-17",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5",
+      "tickers": "",
+      "positive": 0.114883,
+      "negative": 0.006432,
+      "neutral": 0.878685,
+      "confidence": 0.878685
+    },
+    {
       "postid": 194357120030444,
       "text": "US bank stocks endure worst rout in decades as pitfalls multiply - Reuters",
       "post_text": "US bank stocks endure worst rout in decades as pitfalls multiply Reuters",
@@ -580,40 +665,6 @@
       "negative": 0.014463,
       "neutral": 0.028541,
       "confidence": 0.956996
-    },
-    {
-      "postid": 103617089933988,
-      "text": "Wells Fargo Cuts Micron Target 39% Hours Before Earnings - Yahoo Finance",
-      "post_text": "Wells Fargo Cuts Micron Target 39% Hours Before Earnings Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-17",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV2YtMjJrMUNmemhxdDZvRDdCemF3SGVnX1JZenF0OWF4ZDN1Q0Q1eDlfOTctRDYxWERIYk9COUN6S0tMVWdtZW1tZnZqa1drLWZTdWNrTW4xSC1vOV9qOTFRdlptYTJmVDNfUWRZRkdrZDlSdXlkeVhOUmNOeWZqREd2YTdtTTdwVFh2Y2xHME9OeXM3NjYyNWVGdw?oc=5",
-      "tickers": "WFC,TGT,MU",
-      "positive": 0.05155,
-      "negative": 0.895615,
-      "neutral": 0.052835,
-      "confidence": 0.895615
-    },
-    {
-      "postid": 85073114758139,
-      "text": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue - WSJ",
-      "post_text": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-17",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPejI3RFBKUDZjMkRTZDF3SklSV29JcXZoR2hQcTRoejFwMmpDbHVzZ3FDTnkyOXBxbnZHTWJjSlJnRXA4cC1Ma3RUR2huN2U1NWpIdEw2MFVVcXEybHR5Z1E0Y0wzcDNscHNKdmpPWndwdFRSLVByM2NXRWtXX1pTOTZXYm8wV2x6b0lKVFlFSGZnRUFQalZjOHU1TTUzNWRsWVZRRnpLNHE5dHhMQjlr?oc=5",
-      "tickers": "",
-      "positive": 0.972168,
-      "negative": 0.012234,
-      "neutral": 0.015598,
-      "confidence": 0.972168
     },
     {
       "postid": 72507825972163,
@@ -854,23 +905,6 @@
       "confidence": 0.967924
     },
     {
-      "postid": 110022959968905,
-      "text": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
-      "post_text": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-16",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-      "tickers": "NVDA",
-      "positive": 0.966657,
-      "negative": 0.014258,
-      "neutral": 0.019085,
-      "confidence": 0.966657
-    },
-    {
       "postid": 91140975248739,
       "text": "Bank stocks plunge due to cybersecurity concerns - Morning Brew",
       "post_text": "Bank stocks plunge due to cybersecurity concerns Morning Brew",
@@ -1090,6 +1124,23 @@
       "negative": 0.848175,
       "neutral": 0.093939,
       "confidence": 0.848175
+    },
+    {
+      "postid": 100440261755745,
+      "text": "Oracle (ORCL) Q2 2027 Earnings Call Transcript - The Motley Fool",
+      "post_text": "Oracle (ORCL) Q2 2027 Earnings Call Transcript The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-15",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREtxbTdaSjM1NE5GaFhUS0FCa1ZpemE5SzFiQVhLVlIwMXQzSzNQSGdITmZvWkZTYWkyNmFQTFMxSFhwWEt4VnY1a2FNRUlEOUZLdVFabVNMa0stZlpnamV2U3M5Z2ZkRmhhbW53RnBYUGZ2T1otMDFIbXVMMVhlNUtPS3Awdk1xVThJMEpyTElOa3BjTHRzTGt4QTUxVFNOYUljYUtB?oc=5",
+      "tickers": "ORCL",
+      "positive": 0.00522,
+      "negative": 0.008737,
+      "neutral": 0.986043,
+      "confidence": 0.986043
     },
     {
       "postid": 66465725037446,
@@ -1517,23 +1568,6 @@
       "confidence": 0.927774
     },
     {
-      "postid": 51723988221901,
-      "text": "Key tech stocks investors should add to their watchlist for 2027 - Yahoo Finance",
-      "post_text": "Key tech stocks investors should add to their watchlist for 2027 Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXRwS1NXX2VFMGZUVlVqUFAwak8yM1NxZDZjSVpNb3h1ZXJRVUFad2s1N29FRXlZT3IydjR4UGVxTks4MEc1eEtYb2RLQ2Y0VlpudlM5MzJjX0I2M1FNbDFSMXAtSzlwbzNUc0NiWGpvMjlYeWdwc29JSEx0cGNIQnBUbE1XdlZzQVdfTGFLYkJfOE5pSjJ0Z2FB?oc=5",
-      "tickers": "",
-      "positive": 0.014655,
-      "negative": 0.004896,
-      "neutral": 0.98045,
-      "confidence": 0.98045
-    },
-    {
       "postid": 50878865100744,
       "text": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy - Yahoo Finance",
       "post_text": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy Yahoo Finance",
@@ -1668,40 +1702,6 @@
       "negative": 0.655961,
       "neutral": 0.16903,
       "confidence": 0.655961
-    },
-    {
-      "postid": 200967502456960,
-      "text": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week - Reuters",
-      "post_text": "Wall St Week Ahead: Investors seek balm in tech earnings after bruising week Reuters",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-12",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWE9yZUZMTXhTYVVnY2lrZ01lNlNGY2RmeXpKWm15aFE1TEdaT0dPLVdfTzRKQlJOTE5OTTV5dVlFRGRuNmRPTGg4SlVUcVUxYjc0Uk5OYUpzZUE2Um1NcjZWZDVxYV9RR01OWDBWY3RzeTZfLVhxeWg4dHYxWTFlcmZOa2djUnFyZUs5S3hsWEQ5WS1WWHN6YUoycm9jNDFmd3pseDV6VEVaRDFlOEFJelhWZ1g?oc=5",
-      "tickers": "",
-      "positive": 0.886719,
-      "negative": 0.035649,
-      "neutral": 0.077632,
-      "confidence": 0.886719
-    },
-    {
-      "postid": 167177352539673,
-      "text": "The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance",
-      "post_text": "The stock market is losing its most important asset. Investors should be worried. Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-12",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNGtJeDBxUW9jRUYxaHQyVDE4U1NLVzJJNDB5Qlk1czhtLVprQzNTUjNuX0cyVUp2ODhxZW9jZFozX19NYUl0T2FhQ0tUaXd4WXlxSXhJalExdUhBb1k4Ml82OWhLVTgyOFdaOGM3S25aUzdzVXIxZHlvVzVIUDhHbW9SMl91X1VBakxNNEJSMmRyQ1JyWEptbWF3OTVnZkJTY1VhSWdHWHpTRmxmYUhZZ3FMZ3JpbTM2OVZsakk1cC16aFRDLW96NThkYVBGOW13dFE?oc=5",
-      "tickers": "",
-      "positive": 0.014698,
-      "negative": 0.951584,
-      "neutral": 0.033718,
-      "confidence": 0.951584
     },
     {
       "postid": 130065581645089,
