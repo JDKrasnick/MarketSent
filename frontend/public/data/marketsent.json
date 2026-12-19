@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-19T05:17:47.742440Z",
+  "generated_at": "2026-12-19T12:16:28.210179Z",
   "sources": [
     {
       "id": "reddit",
@@ -15,27 +15,44 @@
       "name": "Google News",
       "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-19T05:17:47.742440Z"
+      "updated_at": "2026-12-19T12:16:28.210179Z"
     }
   ],
   "count": 197,
   "posts": [
     {
-      "postid": 29342427588627,
-      "text": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-      "post_text": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
+      "postid": 251269689894631,
+      "text": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
+      "post_text": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-19",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+      "tickers": "",
+      "positive": 0.036867,
+      "negative": 0.945337,
+      "neutral": 0.017795,
+      "confidence": 0.945337
+    },
+    {
+      "postid": 255912509086640,
+      "text": "Micron earnings test tech-fueled stock market rally - CNBC",
+      "post_text": "Micron earnings test tech-fueled stock market rally CNBC",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-18",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5",
       "tickers": "MU",
-      "positive": 0.913206,
-      "negative": 0.047924,
-      "neutral": 0.03887,
-      "confidence": 0.913206
+      "positive": 0.462275,
+      "negative": 0.027406,
+      "neutral": 0.51032,
+      "confidence": 0.51032
     },
     {
       "postid": 221316571305314,
@@ -89,23 +106,6 @@
       "confidence": 0.81026
     },
     {
-      "postid": 98183546116665,
-      "text": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment - WSJ",
-      "post_text": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMUxuSE9FMFo1UFZlT0NyNk10WUMtQ0Z1ZjY1RDJObFhLWERWZEc0aFppYUl3eS1UMmJ5aVpwS0hVdDdLMUdaRm9UbExpVlNzLVdud3g5WmhCZWljWFFoejJ0SVpTaGtnTVdpYjZwU2JCQVA1U2FaNXdxQmxidUhEelhPZXo2RDZKcXF1bkxaUTM1R2RCM3ZYbzdwVHc0azZlUEk1U3ZEVHRENUk4?oc=5",
-      "tickers": "",
-      "positive": 0.974445,
-      "negative": 0.013142,
-      "neutral": 0.012413,
-      "confidence": 0.974445
-    },
-    {
       "postid": 97027860055399,
       "text": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
       "post_text": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally Reuters",
@@ -121,23 +121,6 @@
       "negative": 0.01211,
       "neutral": 0.020738,
       "confidence": 0.967151
-    },
-    {
-      "postid": 90550764612344,
-      "text": "Micron reports record earnings, big profit, stock buyback — and its stock drops - BoiseDev",
-      "post_text": "Micron reports record earnings, big profit, stock buyback — and its stock drops BoiseDev",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "BoiseDev",
-      "source_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLTVKTjdKekVfLWdJU2hycEstVGVkR09xQnBBUVhFUmNuM29lMXRadE13M1BtamJPRmkzNFdhbUc5UVFtVjEyWktfcHpuSDZNQjBvVUV6MGJNS09WZ3U0LVRMWER3anlkeWRUWVd6Y3I2VHFUck9rX2pDWnREMHh2elBTQkZRS2poVlFTUUR0VnlXdUhyY3FBVDV2MUdlMjVmbFVnXzhMMTB0VGd4bEhJdHNXQQ?oc=5",
-      "tickers": "MU",
-      "positive": 0.040901,
-      "negative": 0.917285,
-      "neutral": 0.041814,
-      "confidence": 0.917285
     },
     {
       "postid": 72996240863634,
@@ -240,6 +223,23 @@
       "negative": 0.012313,
       "neutral": 0.014213,
       "confidence": 0.973475
+    },
+    {
+      "postid": 29342427588627,
+      "text": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+      "post_text": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-18",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "tickers": "MU",
+      "positive": 0.913206,
+      "negative": 0.047924,
+      "neutral": 0.03887,
+      "confidence": 0.913206
     },
     {
       "postid": 26987375555398,
@@ -361,21 +361,21 @@
       "confidence": 0.883242
     },
     {
-      "postid": 215624270406693,
-      "text": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up - CNBC",
-      "post_text": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up CNBC",
+      "postid": 222696574644787,
+      "text": "The Search for Value in the Stock Market Has Become Really Weird - WSJ",
+      "post_text": "The Search for Value in the Stock Market Has Become Really Weird WSJ",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-17",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObnRQbUpsWHdQeVJfQ0NXSjlxZmsweHJTSXVZREV0Ym12RXpfMTUyd0Zvcktlc3VVcmMtcDFhWHJvcVl3dExMN1N3MENLSW9taWFzZEg4ZDd5eEVjRlREbUY1N1FVaXZhbjdmQjNoZkd6eV9rZ1F6T2x2c1VqRGo0cGdRVWJYVFhtRXJ3RUhBLTNzbmEtOXpFSkhHRjlPRm1KazRvMdIBqgFBVV95cUxPS0FzNG1ET2Izd3pGVEdsbm40Y3NQa3ZmVDZCTTZXdDdYektNVVg2bnVWUWRvMkhSVDBzUUJKTkdYTUxNcHg2QWZ1dmpoVnVmYTBlR2FubXBGYVppMUlTczFuOTd5bkgzMUFCU08tVjJVNFN5LTBkODZDNlFIdXhQbUZpOHZxWnU5NEt3bHhWRFA0dV9QX3drUlJzVVNZRHEya2s2bVV3S0g5Zw?oc=5",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1BPU1JtNVkwd2pCN29nMEhHQ2V3bDg0a1FWWWZjbnJUTHpXX3NPTTBpQTJuN0hmRmdTVktLWnZ4clBlV2VYUlFQeV95NlI1WFQ5cnU3Wjk1N21xTlhxUy1QeEljay1QelRrNlUxY3hBcXdRWVNEYm9CYjJhVWtIUXBsQmQ3NDIxMDRELUxpamxZOU02cm1tQVVTSEZRVldPc0Q0MGV4ME15d1RB?oc=5",
       "tickers": "",
-      "positive": 0.114883,
-      "negative": 0.006432,
-      "neutral": 0.878685,
-      "confidence": 0.878685
+      "positive": 0.039494,
+      "negative": 0.348725,
+      "neutral": 0.611781,
+      "confidence": 0.611781
     },
     {
       "postid": 194357120030444,
@@ -854,6 +854,23 @@
       "confidence": 0.967924
     },
     {
+      "postid": 110022959968905,
+      "text": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+      "post_text": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-16",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+      "tickers": "NVDA",
+      "positive": 0.966657,
+      "negative": 0.014258,
+      "neutral": 0.019085,
+      "confidence": 0.966657
+    },
+    {
       "postid": 91140975248739,
       "text": "Bank stocks plunge due to cybersecurity concerns - Morning Brew",
       "post_text": "Bank stocks plunge due to cybersecurity concerns Morning Brew",
@@ -905,6 +922,23 @@
       "confidence": 0.67886
     },
     {
+      "postid": 262429449467089,
+      "text": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg",
+      "post_text": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap Bloomberg",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-15",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Bloomberg",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+      "tickers": "ORCL",
+      "positive": 0.849167,
+      "negative": 0.076796,
+      "neutral": 0.074036,
+      "confidence": 0.849167
+    },
+    {
       "postid": 233204914673568,
       "text": "Oracle pops 10% as analysts applaud earnings momentum - CNBC",
       "post_text": "Oracle pops 10% as analysts applaud earnings momentum CNBC",
@@ -954,6 +988,23 @@
       "negative": 0.027506,
       "neutral": 0.187974,
       "confidence": 0.78452
+    },
+    {
+      "postid": 180716857422150,
+      "text": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year. - The Motley Fool",
+      "post_text": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year. The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-15",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQnF3UzdWNjl5SGtWb0hJOFdIc1lsZWJmMG9yRWhuZ09vMzN1a2pLWTZod0o0T0ZkVXZXemFDakhVblZVcndqMEx5WDVEb1hUOFFNc3l5ZlhETUNHUm15Zl9MUEVsV0pMWFBjd1hXM2M0cHR6X29YT2dpakJDdnNOeDhGZmtoM0ljbWFHc2NCak9fdjBwZEtNblFNaXdtSWhSMllyV3hyYWNyNGE2TElSalNJSWhiYXllQXNqREpIMkR5TUh0b09Waw?oc=5",
+      "tickers": "",
+      "positive": 0.012565,
+      "negative": 0.008688,
+      "neutral": 0.978748,
+      "confidence": 0.978748
     },
     {
       "postid": 166099316563007,
@@ -1041,23 +1092,6 @@
       "confidence": 0.848175
     },
     {
-      "postid": 100440261755745,
-      "text": "Oracle (ORCL) Q2 2027 Earnings Call Transcript - The Motley Fool",
-      "post_text": "Oracle (ORCL) Q2 2027 Earnings Call Transcript The Motley Fool",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-15",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOREtxbTdaSjM1NE5GaFhUS0FCa1ZpemE5SzFiQVhLVlIwMXQzSzNQSGdITmZvWkZTYWkyNmFQTFMxSFhwWEt4VnY1a2FNRUlEOUZLdVFabVNMa0stZlpnamV2U3M5Z2ZkRmhhbW53RnBYUGZ2T1otMDFIbXVMMVhlNUtPS3Awdk1xVThJMEpyTElOa3BjTHRzTGt4QTUxVFNOYUljYUtB?oc=5",
-      "tickers": "ORCL",
-      "positive": 0.00522,
-      "negative": 0.008737,
-      "neutral": 0.986043,
-      "confidence": 0.986043
-    },
-    {
       "postid": 66465725037446,
       "text": "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout - Yahoo Finance",
       "post_text": "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout Yahoo Finance",
@@ -1124,6 +1158,23 @@
       "negative": 0.006336,
       "neutral": 0.986275,
       "confidence": 0.986275
+    },
+    {
+      "postid": 40642675444798,
+      "text": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year. - Nasdaq",
+      "post_text": "Can Stocks Bounce Back in 2027? Here's Where Wall Street Sees the S&P 500 in a Year. Nasdaq",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-15",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObXJkNkc5T3FyTWlaTG9ab3VqTVE1TS1oaXk3QUNTZzFkVi1UMmxGODExWGlGWGVJbTZ2eVZkNUJwWDZjb1lkVEtVQnBWY0JOOGhIdTZ1R2x6cmdpajkyM2VPcWlheDRsemZTTHVodkhRZk41Ry1Tam45bjUwQzFkNHVSc0ZVVmNOa2pmQWVkalNFQ25rYUdpcnotQVFvaTk3ckE?oc=5",
+      "tickers": "",
+      "positive": 0.035899,
+      "negative": 0.007389,
+      "neutral": 0.956712,
+      "confidence": 0.956712
     },
     {
       "postid": 26984210830973,
@@ -1194,23 +1245,6 @@
       "confidence": 0.985834
     },
     {
-      "postid": 251269689894631,
-      "text": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
-      "post_text": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
-      "tickers": "",
-      "positive": 0.036867,
-      "negative": 0.945337,
-      "neutral": 0.017795,
-      "confidence": 0.945337
-    },
-    {
       "postid": 225444240135096,
       "text": "Options traders see big moves for Oracle's earnings. Here are the trades - CNBC",
       "post_text": "Options traders see big moves for Oracle's earnings. Here are the trades CNBC",
@@ -1260,23 +1294,6 @@
       "negative": 0.791743,
       "neutral": 0.043935,
       "confidence": 0.791743
-    },
-    {
-      "postid": 220109779350859,
-      "text": "Oracle stock too cheap after earnings beat, says Jefferies' Brent Thill - CNBC",
-      "post_text": "Oracle stock too cheap after earnings beat, says Jefferies' Brent Thill CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdmMyazgyd01tRl9nZnJqX0VYM0NoUzV1UVRhNHQ4TTNhVzAwZHF5bm1qNW5DMTlMd0tCUlZRRnotVjJLb01TODE4ckh0RUlONDdMdmJTbkZpSWpReTZIWFFYa1VqbERUMEhaRHgzbWx1S25LaFBmRWxvYk1SaFROWWhQLTAydWZvdmtzVTkycXE2X3dkTjJFd2Jjcm4yTW96QkxFX1ZrYUYwelJ5RjhlZlhR?oc=5",
-      "tickers": "ORCL",
-      "positive": 0.431534,
-      "negative": 0.362722,
-      "neutral": 0.205744,
-      "confidence": 0.431534
     },
     {
       "postid": 205200390467673,
@@ -1381,23 +1398,6 @@
       "confidence": 0.985965
     },
     {
-      "postid": 135097583371325,
-      "text": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade - Nasdaq",
-      "post_text": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade Nasdaq",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMlBRRGVXNGZ5X2cwXzJucVJPd3Z4X29UUmRRS2x4c2U4Nko3VTFVSVpiTjNtSlk1YkRJYmFfeDFnb0lRMy1yRFpTaDRkZXQ3cE1XWlIwOG1XQ2FyZTBFdVN5V01HUmY3RWlwN3BkSk9ZaUZtRlhWVHlwZmNJdlR0TG9VdVBORVVQYnNHaHEzUzV4cktOOGlCU0ZjSUxlcnpiZVRWT1JyNkl4WUx2RDdBcVZMM2l6NGhnWFhBd2FB?oc=5",
-      "tickers": "ORCL,MU",
-      "positive": 0.26499,
-      "negative": 0.686042,
-      "neutral": 0.048968,
-      "confidence": 0.686042
-    },
-    {
       "postid": 116188831347232,
       "text": "Oracle beats on earnings and guidance as cloud revenue jumps 80% - CNBC",
       "post_text": "Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC",
@@ -1430,6 +1430,23 @@
       "negative": 0.00915,
       "neutral": 0.965637,
       "confidence": 0.965637
+    },
+    {
+      "postid": 88249379740542,
+      "text": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade? - Yahoo Finance",
+      "post_text": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade? Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-14",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTW9fUkVsREVfMTQ2REFvc2xxNEQwRWpVZXlkSXZoTUNzOHJhVVg5MEU4X3hIZDFtX2hkRm8wNTB6QVNzTnMtVXdvVkFfM3A2RDFJWVcwbTZETmEzQ2hlbUNndFB2NHhCdFJLakJRMjVNQXU4TnJQUWJfemJHbzZoVG1jckp2TndRd1R1eVhvWGIzanhhb2NhX2dOeG9jaEU?oc=5",
+      "tickers": "ORCL",
+      "positive": 0.011959,
+      "negative": 0.008782,
+      "neutral": 0.97926,
+      "confidence": 0.97926
     },
     {
       "postid": 80054820404846,
@@ -1500,6 +1517,23 @@
       "confidence": 0.927774
     },
     {
+      "postid": 51723988221901,
+      "text": "Key tech stocks investors should add to their watchlist for 2027 - Yahoo Finance",
+      "post_text": "Key tech stocks investors should add to their watchlist for 2027 Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-14",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUXRwS1NXX2VFMGZUVlVqUFAwak8yM1NxZDZjSVpNb3h1ZXJRVUFad2s1N29FRXlZT3IydjR4UGVxTks4MEc1eEtYb2RLQ2Y0VlpudlM5MzJjX0I2M1FNbDFSMXAtSzlwbzNUc0NiWGpvMjlYeWdwc29JSEx0cGNIQnBUbE1XdlZzQVdfTGFLYkJfOE5pSjJ0Z2FB?oc=5",
+      "tickers": "",
+      "positive": 0.014655,
+      "negative": 0.004896,
+      "neutral": 0.98045,
+      "confidence": 0.98045
+    },
+    {
       "postid": 50878865100744,
       "text": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy - Yahoo Finance",
       "post_text": "Jim Cramer on 5 Stocks After the Sell-Off and the Dips He’d Buy Yahoo Finance",
@@ -1549,23 +1583,6 @@
       "negative": 0.898461,
       "neutral": 0.016897,
       "confidence": 0.898461
-    },
-    {
-      "postid": 8231537315408,
-      "text": "U.S. Stocks Slip to Start the Week - WSJ",
-      "post_text": "U.S. Stocks Slip to Start the Week WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb2JxVllTN0JQd0ItN0t3UkNtSmNfRFhrbnlubXNZMFlDRzlLbEFlMGt3QmlxaFc0ZWRVSzlUREhRRkZxT1J4MG9lSE5vcE9ybHZVRndoZkJCYmhrS0dxMUFDMGdKeVJNOC1sdmUwTV9mdHI3WndMbXRSaHdoczVpSmh1Nk04Z00wVUFuWm5fdWl0NU5JR25rLXd5UUxuNm0yQWU3N2haYU5xTGtMMmZqaA?oc=5",
-      "tickers": "",
-      "positive": 0.025279,
-      "negative": 0.925742,
-      "neutral": 0.048979,
-      "confidence": 0.925742
     },
     {
       "postid": 240242143717004,
@@ -1702,23 +1719,6 @@
       "negative": 0.762822,
       "neutral": 0.206402,
       "confidence": 0.762822
-    },
-    {
-      "postid": 90755369068396,
-      "text": "US stocks end mostly higher and bonds gain as oil drops - Euronext Markets: Real-time Stock Market Data | live",
-      "post_text": "US stocks end mostly higher and bonds gain as oil drops Euronext Markets: Real-time Stock Market Data | live",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-12",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Euronext Markets: Real-time Stock Market Data | live",
-      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1UzdXNUXzVNQUxEdXQ3NE1SNUE0c3AxczFvc3I3TFRHY2RuVUN5VXJmb1kxajhRMnUtMDZXekVTOXB1VGlwRGhnMDA1MDMzcXBFcWg4cmlNaEFCVnh6RVFPdnZEaVZRcWd3akFETVYzQWoxdzdmdGVKeHNVc0F3dmk0MTJQN3V1b3IyeWo0SURGVEY0aDdZR0NUd1U?oc=5",
-      "tickers": "",
-      "positive": 0.389748,
-      "negative": 0.141841,
-      "neutral": 0.46841,
-      "confidence": 0.46841
     },
     {
       "postid": 246152955162323,
