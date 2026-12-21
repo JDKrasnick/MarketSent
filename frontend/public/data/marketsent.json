@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T05:45:36.484323Z",
+  "generated_at": "2026-12-21T15:30:20.939701Z",
   "sources": [
     {
       "id": "reddit",
@@ -15,27 +15,112 @@
       "name": "Google News",
       "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-21T05:45:36.484323Z"
+      "updated_at": "2026-12-21T15:30:20.939701Z"
     }
   ],
   "count": 197,
   "posts": [
     {
-      "postid": 236525344318944,
-      "text": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On - The Motley Fool",
-      "post_text": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On The Motley Fool",
+      "postid": 148707964826522,
+      "text": "20 Best Stocks To Buy Now For January 2027 - Forbes",
+      "post_text": "20 Best Stocks To Buy Now For January 2027 Forbes",
       "score": 0,
       "upvote_ratio": 0,
-      "creation": "2026-12-20",
+      "creation": "2026-12-21",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN0s1RmhXQXpPZXc4djJDaWljY3dHUWpNZWxUMW52c3pGSmRnVHY1Q2ZCZFB3Y09nenRxNWpUY2oyNHpLRTNJVzBmbTFCaklpUy1IVUk3b25NRC14MXFkMi1xSVJfcGFVcHZiZHJfQTVxVWZ2Q2RFQXNhclVLUVJVSFFBdnQ5dWRHLUhmVVA3TnVOeHlUZ1NWdTBOa0dJX3lyZEtOZDZ3Uld5N2t3TGwtUUV5MkY?oc=5",
+      "publisher": "Forbes",
+      "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFRyQXI5cFVEOTVQNUY4eFRRQjlFemtwREk5Ukd3LXlhZXlTTFZ1dWJfandob0xaTnp0MDcycTNlR3A0ay1nRFZhWjAxd0JiVjhFUEJGWTZEZWNCS1k1eW41d2h3czh2dWRDSWRpNkdyM213dW56NlVDNTJJS0ExTVoxUGZfQmRoVWZZ?oc=5",
       "tickers": "",
-      "positive": 0.019546,
-      "negative": 0.016534,
-      "neutral": 0.96392,
-      "confidence": 0.96392
+      "positive": 0.652349,
+      "negative": 0.026525,
+      "neutral": 0.321125,
+      "confidence": 0.652349
+    },
+    {
+      "postid": 108106491137851,
+      "text": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
+      "post_text": "Stocks post gains as investors weigh AI, inflation risks Reuters",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+      "tickers": "",
+      "positive": 0.370766,
+      "negative": 0.098547,
+      "neutral": 0.530687,
+      "confidence": 0.530687
+    },
+    {
+      "postid": 74052787870880,
+      "text": "European luxury stocks shed $375 billion in bruising 2026 - Reuters",
+      "post_text": "European luxury stocks shed $375 billion in bruising 2026 Reuters",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Reuters",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
+      "tickers": "",
+      "positive": 0.041711,
+      "negative": 0.880932,
+      "neutral": 0.077358,
+      "confidence": 0.880932
+    },
+    {
+      "postid": 67413183085667,
+      "text": "Asian stocks start week on front foot to extend rebound - AFP.com",
+      "post_text": "Asian stocks start week on front foot to extend rebound AFP.com",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "AFP.com",
+      "source_url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YN0hfMXY2d2dDX2QtRzVVS3pnRDFXRktqM1BkcHkxTTJXMU9EWi10Tk5WQkh3c0FtU2NSV0ZhUkNGek5LN2pIelRqYVBwSXJZUzNjaTEtaEt5VDZFQTREZkotSEFxemJVQlNtamxyV2w3eVMya3hXSVdlUzE?oc=5",
+      "tickers": "",
+      "positive": 0.916747,
+      "negative": 0.015634,
+      "neutral": 0.067619,
+      "confidence": 0.916747
+    },
+    {
+      "postid": 61064371597000,
+      "text": "What to Expect From French Stocks in 2027 - Morningstar",
+      "post_text": "What to Expect From French Stocks in 2027 Morningstar",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Morningstar",
+      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXc1cEFWYThlMGY4Z3FUTG9CeExCc1EtMloxMzY0RmtqTHJZWDEzVV9Jbk1Da2tfdldXRTRfWWM3QzROTjdVeEJBclItUm1TdEpCSEtDb3JZWUp5anBnWTk0MklaWVU0VC1YUGF1bGpzUWJfbTNoNXNtazlaSDF3SA?oc=5",
+      "tickers": "",
+      "positive": 0.005798,
+      "negative": 0.011733,
+      "neutral": 0.982469,
+      "confidence": 0.982469
+    },
+    {
+      "postid": 46268616020374,
+      "text": "Nasdaq Leads the Way as Stocks Extend Winning Streak - WSJ",
+      "post_text": "Nasdaq Leads the Way as Stocks Extend Winning Streak WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
+      "tickers": "",
+      "positive": 0.973032,
+      "negative": 0.010816,
+      "neutral": 0.016152,
+      "confidence": 0.973032
     },
     {
       "postid": 226413567282831,
@@ -106,23 +191,6 @@
       "confidence": 0.961692
     },
     {
-      "postid": 117517463349373,
-      "text": "The Top Stocks to Double Up on for 2027 - Nasdaq",
-      "post_text": "The Top Stocks to Double Up on for 2027 Nasdaq",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-19",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xNHJZSjAtcXRaclY5YWNPTXQ2VDZMUVhJMVRtdllUQkR6SlJvN0FJbXE3WFlrdkFxUGNlcm93SjVXaXBlNkt1REViTzhXdEFuNV90WWhLd2JONWxRX3Rxa3dKem4?oc=5",
-      "tickers": "",
-      "positive": 0.963364,
-      "negative": 0.01036,
-      "neutral": 0.026276,
-      "confidence": 0.963364
-    },
-    {
       "postid": 70539987638997,
       "text": "5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends - Yahoo Finance",
       "post_text": "5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends Yahoo Finance",
@@ -157,23 +225,6 @@
       "confidence": 0.87066
     },
     {
-      "postid": 8454189638572,
-      "text": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later) - Yahoo Finance",
-      "post_text": "3 Dividend Stocks to Buy in 2027 and Hold Until 2032 (or Later) Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-19",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR3lKR0thcHVWMkVCWkx4ZVBDT1pjUlVZNzFsZVhlWFAzM1A3SXhSdHd6NnhyVy1hMVM1QS1UXzQyV3JKNnBQLUUyenNmaW1lSlFHdEZhRDVsLS02clh6MTBBaTZVNVhQRGZCeHk0VGI5RU9Xd2h4YlZmM1BqbzdTbnU5QmN6NUdqdkpvNnJLeGpHNi1DYVE?oc=5",
-      "tickers": "",
-      "positive": 0.007647,
-      "negative": 0.010451,
-      "neutral": 0.981903,
-      "confidence": 0.981903
-    },
-    {
       "postid": 4402888997174,
       "text": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day - Yahoo Finance",
       "post_text": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day Yahoo Finance",
@@ -189,23 +240,6 @@
       "negative": 0.440741,
       "neutral": 0.457019,
       "confidence": 0.457019
-    },
-    {
-      "postid": 258948616732515,
-      "text": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal - Yahoo Finance",
-      "post_text": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOckVuUTZFTjBzUXd0b1pSNDB3VnhiWkhqT1lYbDZCMWdQZEdmNEJzZWlxWEkxVTd2NGltdllkOFFqMC1FZFFxd2pueVB4LXFuaS11bWRCVFFFSVZtbkNEc3liSVR2U1JEOUpQclJ6VVBqT2E4aWprYzZ2WEh4V190UEc0MlBXWElnQnVsOUlReGJEdXNXVWp2aVBnYXltN2dP?oc=5",
-      "tickers": "",
-      "positive": 0.246393,
-      "negative": 0.189578,
-      "neutral": 0.564029,
-      "confidence": 0.564029
     },
     {
       "postid": 255912509086640,
@@ -311,8 +345,8 @@
     },
     {
       "postid": 100450109869257,
-      "text": "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
-      "post_text": "The stock market just staged a monster rally. Don't believe the hype. Yahoo Finance",
+      "text": "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
+      "post_text": "The stock market just staged a monster rally. Don't believe the hype Yahoo Finance",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-18",
@@ -321,10 +355,10 @@
       "publisher": "Yahoo Finance",
       "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEN1RWdCTWhNX0ExQU1vMWkwM0pxR1dsQjJGU0NiOXJsV3BHblJPMmRTTkZkNnZtTWUzRWwzbjVWc2NSQkNUbk4tSmRrdkFnNkttUGplRDRXNFNnd1pfTXE2V2VidG5ha3I3QVN2SG45bWxxWGNKMHVDbjVCMEk5QnJ5dkw5cW9MdDFMd1NicHVfT3ZTQjhKQmFDZTN4WGVNX0M3aWUwZEtxeW4wX3lWd1BTTW5wcWNUOXZxb3YxWkg?oc=5",
       "tickers": "",
-      "positive": 0.052632,
-      "negative": 0.022545,
-      "neutral": 0.924823,
-      "confidence": 0.924823
+      "positive": 0.168556,
+      "negative": 0.021184,
+      "neutral": 0.81026,
+      "confidence": 0.81026
     },
     {
       "postid": 98919719639467,
@@ -854,6 +888,23 @@
       "confidence": 0.710163
     },
     {
+      "postid": 87216473308581,
+      "text": "Howard Lutnick Is Moving More Stocks Than Just Nvidia - Barron's",
+      "post_text": "Howard Lutnick Is Moving More Stocks Than Just Nvidia Barron's",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-17",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Barron's",
+      "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTBQUjMxTEJsYndDNGFIZUdabFZNRjI4eDY2MGtueUVITi1Tb2x3TEtMbUZ4alNkbUI4YklveFBUdW40SGZIUm9oTEp3bXc2aFZxUHh4VmdoN2RlR0IzWnFNX0hZSmJ0aWZLU0ttUEdfX2JkX1ltV1pxaE5NRUFucVNNd0dONHhnM09jUHlqeVg?oc=5",
+      "tickers": "NVDA",
+      "positive": 0.895053,
+      "negative": 0.022517,
+      "neutral": 0.08243,
+      "confidence": 0.895053
+    },
+    {
       "postid": 85073114758139,
       "text": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue - WSJ",
       "post_text": "BlackBerry Lifts Outlook as Demand Fuels Jump in Profit, Revenue WSJ",
@@ -954,6 +1005,23 @@
       "negative": 0.025461,
       "neutral": 0.296443,
       "confidence": 0.678096
+    },
+    {
+      "postid": 15718629593000,
+      "text": "Tech Sell-Off: 2 \"Magnificent Seven\" Stocks to Buy Heading Into 2027 - The Motley Fool",
+      "post_text": "Tech Sell-Off: 2 \"Magnificent Seven\" Stocks to Buy Heading Into 2027 The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-17",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObEhtcTU5amVOMmlZUmJnTTY5aEtQaGNSempDUDRtWng1OFUxWmN3V3lSQmVlaGlUaDY0ZzZiaTFiTjd4YkVEcG1ZYWpSLUVsaElfNVg2bEpZOUJFRmdxVjBmUFBMbUdNYXhoclZSSmtsVmRFN2YzTDY0dGkwc2VaX3dtby1tbWk4aFhOVzA0ZW5tRVR0QWd0emNiTXA2TkJWSUR6c1JNcjg?oc=5",
+      "tickers": "",
+      "positive": 0.036599,
+      "negative": 0.01199,
+      "neutral": 0.951411,
+      "confidence": 0.951411
     },
     {
       "postid": 253689932078274,
@@ -1075,21 +1143,21 @@
       "confidence": 0.967924
     },
     {
-      "postid": 91140975248739,
-      "text": "Bank stocks plunge due to cybersecurity concerns - Morning Brew",
-      "post_text": "Bank stocks plunge due to cybersecurity concerns Morning Brew",
+      "postid": 41950268835420,
+      "text": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move - WSJ",
+      "post_text": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move WSJ",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-16",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Morning Brew",
-      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONjRGTHpJeDU3d29CLWV1LXhKV3Y3dVoyeU54VjU1a0lCNlZjVXczbTRaeDgyUlZoSEtnVWpKd2tTYXdYdkI4ZElYa1VJaldhbkxvb0hDOHNyNVJSczZidHhXOFp1dm0xYXVzeUhOQWw4YkpodWttRFdobnl5MG41Z1pfSHRBVk5veGRuWA?oc=5",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
       "tickers": "",
-      "positive": 0.027678,
-      "negative": 0.906664,
-      "neutral": 0.065658,
-      "confidence": 0.906664
+      "positive": 0.136247,
+      "negative": 0.082814,
+      "neutral": 0.780939,
+      "confidence": 0.780939
     },
     {
       "postid": 22608120760223,
@@ -1381,6 +1449,23 @@
       "confidence": 0.984474
     },
     {
+      "postid": 10961302714863,
+      "text": "What to Expect for Markets in 2027. Plus, 10 Stocks That Could Outperform. - Barron's",
+      "post_text": "What to Expect for Markets in 2027. Plus, 10 Stocks That Could Outperform. Barron's",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-15",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Barron's",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGpuUHZRUkFRN2NxNnNDbUI3cXVyck5ESTg1WGw1amVQOWowUXp3dU1hM0ViTVpUZ0FlR3lrX0ZQUUtVV1NFZDY3anZ3OTJUTjZ6T2VhQWlfNlBsWVFCT20zbHhQbVlQZHp0blVhRUdUNFVraXF6b2J6TEg0MG1Qd1ZmeUFwbzItNGR0WTNFNDhnakd1SFcxX0ZEemVqR01m?oc=5",
+      "tickers": "",
+      "positive": 0.030995,
+      "negative": 0.009665,
+      "neutral": 0.95934,
+      "confidence": 0.95934
+    },
+    {
       "postid": 251269689894631,
       "text": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow - WSJ",
       "post_text": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow WSJ",
@@ -1413,23 +1498,6 @@
       "negative": 0.004279,
       "neutral": 0.949695,
       "confidence": 0.949695
-    },
-    {
-      "postid": 223929113625832,
-      "text": "Asian Equities Rise as Tech Stocks Rebound - WSJ",
-      "post_text": "Asian Equities Rise as Tech Stocks Rebound WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOUNrYXUzNkV2STBnS3BOMTdPb1BXbUNSeXJ1RjUtZktlSU5wU011dU9QTDNPTF9TMkdFT2tVZW8wa1dwSDEtZmwtbHZlN2tQOTBBdDI0dXVxb3BPbF9Ka0FYRGlacDNybUJKM1U5VUJnWERLWTk5ajZLSVFqRHowRDM4TEJvVGxTUDlneXFCRQ?oc=5",
-      "tickers": "",
-      "positive": 0.97072,
-      "negative": 0.013735,
-      "neutral": 0.015545,
-      "confidence": 0.97072
     },
     {
       "postid": 220385047777615,
@@ -1517,23 +1585,6 @@
       "confidence": 0.943526
     },
     {
-      "postid": 177982542345637,
-      "text": "Your Hot Growth Stocks Are Officially in the Bargain Bin - WSJ",
-      "post_text": "Your Hot Growth Stocks Are Officially in the Bargain Bin WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRFAxbDd0WVJmakhVR2pfRkhrczhGRlMyRmw1czZaVUxOVmMyTmtvUUZsY0NCN005eWpvd0Z4UEF4Y3JxZTlINmctOWE4MzlQTmpxVVB4WDNoV1J4MFVaLTc4MTk5UGNpRHVmbHRIQ2FoSm9zajdGUlBkX1ZWMzVPckFMNGxldzFMeWxmV2lLcFBIMi02OTlyVlBISkIyV1pIMWc?oc=5",
-      "tickers": "",
-      "positive": 0.068015,
-      "negative": 0.004378,
-      "neutral": 0.927607,
-      "confidence": 0.927607
-    },
-    {
       "postid": 171564813458798,
       "text": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks - CNBC",
       "post_text": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks CNBC",
@@ -1568,23 +1619,6 @@
       "confidence": 0.985965
     },
     {
-      "postid": 149236346186332,
-      "text": "Oracle Earnings: AI Spending Continues But is Generating Returns - Barron's",
-      "post_text": "Oracle Earnings: AI Spending Continues But is Generating Returns Barron's",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Barron's",
-      "source_url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ERTRxRDdIRXJhUUZGaTd3UUxzc3dTbDBYWkhaNEtDSWtqeVRPd3BDVF9QaHRTd2ZRbHN1NFYyWGJTQ0pSNi1sVWJqMVBoOVRTaml5dWRSbDR4YndRRjVxV0JlemcxNTNQdXlIdko0MUtoc3NVUmdEZA?oc=5",
-      "tickers": "ORCL",
-      "positive": 0.019779,
-      "negative": 0.017219,
-      "neutral": 0.963002,
-      "confidence": 0.963002
-    },
-    {
       "postid": 116188831347232,
       "text": "Oracle beats on earnings and guidance as cloud revenue jumps 80% - CNBC",
       "post_text": "Oracle beats on earnings and guidance as cloud revenue jumps 80% CNBC",
@@ -1600,23 +1634,6 @@
       "negative": 0.014942,
       "neutral": 0.033662,
       "confidence": 0.951397
-    },
-    {
-      "postid": 88249379740542,
-      "text": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade? - Yahoo Finance",
-      "post_text": "Oracle’s make-or-break moment: Can earnings save its stock and the AI trade? Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTW9fUkVsREVfMTQ2REFvc2xxNEQwRWpVZXlkSXZoTUNzOHJhVVg5MEU4X3hIZDFtX2hkRm8wNTB6QVNzTnMtVXdvVkFfM3A2RDFJWVcwbTZETmEzQ2hlbUNndFB2NHhCdFJLakJRMjVNQXU4TnJQUWJfemJHbzZoVG1jckp2TndRd1R1eVhvWGIzanhhb2NhX2dOeG9jaEU?oc=5",
-      "tickers": "ORCL",
-      "positive": 0.011959,
-      "negative": 0.008782,
-      "neutral": 0.97926,
-      "confidence": 0.97926
     },
     {
       "postid": 80054820404846,
@@ -1685,23 +1702,6 @@
       "negative": 0.019764,
       "neutral": 0.026906,
       "confidence": 0.95333
-    },
-    {
-      "postid": 44138757195293,
-      "text": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks - Financial Times",
-      "post_text": "US stocks to shake off AI jitters with double-digit gains in 2027, say Wall Street banks Financial Times",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-14",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Financial Times",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPamtKaGZuRmxzUzQ0NnV4ZFNKR2doOGtMZHVPa25ZUlFuSVlzYUJQNGFRUVFkWDhpTnhpRW5VVFlVWHpjbms2aU5PWlkwZzBsOU9ROEJyU1J0MlY4anlhTFhDUTgycjJKaElQSHctMmxVc3dxdXZVU2FCX2ZCYkNVR1VYSW8?oc=5",
-      "tickers": "",
-      "positive": 0.699069,
-      "negative": 0.226449,
-      "neutral": 0.074482,
-      "confidence": 0.699069
     },
     {
       "postid": 28203344673280,
