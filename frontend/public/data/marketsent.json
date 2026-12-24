@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-23T23:00:59.555630Z",
+  "generated_at": "2026-12-24T06:12:00.934009Z",
   "sources": [
     {
       "id": "reddit",
@@ -13,9 +13,10 @@
     {
       "id": "google_news",
       "name": "Google News",
-      "status": "ok",
+      "status": "stale",
       "item_count": 100,
-      "updated_at": "2026-12-23T23:00:59.555630Z"
+      "updated_at": "2026-12-23T23:00:59.555630Z",
+      "message": "HTTP Error 429: Too Many Requests"
     }
   ],
   "count": 197,
