@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T06:08:21.029900Z",
+  "generated_at": "2026-12-25T13:53:51.085675Z",
   "sources": [
     {
       "id": "reddit",
@@ -15,11 +15,28 @@
       "name": "Google News",
       "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-25T06:08:21.029900Z"
+      "updated_at": "2026-12-25T13:53:51.085675Z"
     }
   ],
   "count": 197,
   "posts": [
+    {
+      "postid": 280779562684566,
+      "text": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow - Bloomberg.com",
+      "post_text": "China Stocks Erase Rally Sparked by Authorities’ Rare Midday Vow Bloomberg.com",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-25",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQmx6V3owaUtWcHBTYktiZjJZRjc4eGl3dHVCYjQ5U3ZKRXlabTdVcFJGX2d3b0pFdERXTzVVRF9rVXh4d0NZVmtfbXk5aXVpYVJ4c2l3VmMyZVlHb0hKTmhEaEFSRC1vMHlPOVRwbC01eGdUSVlxRGZPVVVKTnRySGdSbjJEdEhVRzN4NmwtT2VZQ21DaTU4UXpWYXk4OEw0WEE2TnhPZEZ2WVJxdll3eG1ud2s?oc=5",
+      "tickers": "",
+      "positive": 0.197287,
+      "negative": 0.239707,
+      "neutral": 0.563006,
+      "confidence": 0.563006
+    },
     {
       "postid": 268898090722719,
       "text": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027 - Nasdaq",
@@ -38,6 +55,23 @@
       "confidence": 0.818839
     },
     {
+      "postid": 136167736913485,
+      "text": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment - CNBC",
+      "post_text": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment CNBC",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-25",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkJLSklFTkhlR1JCRVA2MW80YTZ1VTRWOVNMcURCMU9UcVBJWThaRTVURzNUUUtrbWM4a2RNQWhhYzYxdi1ZQTlCLUNmR3M0bVNNaWtZbkFvR3RpR0lXX3ZIOVFlUFljNHp1U2F3S2VPTnJfSWpraTBlMzZEeFktdnZYYno0MENTN0lsYjZBMHlSWm1Pb2E0QWdfX0ZMbjVaSnh4QjBVN0QyS20waTgyVl94eHVxN1ZGSHFOaHh1dEvSAcYBQVVfeXFMTnpNVUx1elM0WE91Rjg0UW5ZNWVOLTYxX0xCU0ljSUNWSXZybVZONjJCcVQ4Q1B6dlJ1VzkxdXJpVzMyTVprQmVPQ19feC1QbDVLcEN6UTYzNVFTdEx2ci1KQW9RaU5XOTN0ZmdvT2Q4eHh1R1ltcWRpRm9ibm9FUE1lcUN6V292OEZPLUp1ZmNRQ09zQWQzRDJJX1ZFNFM0VUNRYnNxT0Jhd0NWRy1nMFVUSW9CZWhaQkdyT3dUMFgydk1JWlZ3?oc=5",
+      "tickers": "",
+      "positive": 0.122203,
+      "negative": 0.811367,
+      "neutral": 0.06643,
+      "confidence": 0.811367
+    },
+    {
       "postid": 127387640901690,
       "text": "5 Stocks That Will Make You Rich Over the Next 5 Years - Yahoo Finance",
       "post_text": "5 Stocks That Will Make You Rich Over the Next 5 Years Yahoo Finance",
@@ -53,6 +87,23 @@
       "negative": 0.00689,
       "neutral": 0.903887,
       "confidence": 0.903887
+    },
+    {
+      "postid": 265475605475057,
+      "text": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years - Yahoo Finance",
+      "post_text": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNbGpWQkVvNkxGSHhkT1Z6YnZCMlRHb0QwSDFMNmprQ09qRG1MZ0xGOVluU0lLc19YdWtrUHZMakF1ZDUxOEZ6a2RiZ0Q0c3hzWjc1aEFMVjk5cDF5bkhRRVRveUVhN3E4WWRCdVI1MTM1WnFWb2pwUVp4YUxRcmppU1BSNkFHUEtVUDdJM1F3SnFVRHZiWWR6WEVYWVg3MHBWZ0tzOGNBZkc2SERSQ1RmRlZKcEhCdG9XUFRWM3MtZ1JBZ2Zlb2Y3SENveXVSSEt4cTZ2akw2dVZ6TjlUR3FxcE9iLWozUFVjSk5QcXhLZUVLSkkxcmdYNFZ1dHI?oc=5",
+      "tickers": "MRNA,NVDA",
+      "positive": 0.0598,
+      "negative": 0.04214,
+      "neutral": 0.898061,
+      "confidence": 0.898061
     },
     {
       "postid": 220979473636764,
@@ -106,6 +157,23 @@
       "confidence": 0.979352
     },
     {
+      "postid": 198122465889346,
+      "text": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down - CNBC",
+      "post_text": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down CNBC",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMm1VamZGME11aGQ2dXEtNzhtSjZ4Zi03TWM2VUYtZW1jcTdObUI5eDhWRkNaQzlkbk05azM2WU50dmNVcW9aQUZMbVBwZGp3dEN3Ym0wSGo0TlE3VEM2bWF1MXpjZHBuTVU3dVZoRTNIR094UVdVUk84YksyUG9CSUE5OTU2T1FoaUl0ZW9BemlDbWtqeDJuUEpTMjN3YUh0b09tYnZFaTBxOE0zbTBZX0Fn?oc=5",
+      "tickers": "",
+      "positive": 0.287499,
+      "negative": 0.083217,
+      "neutral": 0.629284,
+      "confidence": 0.629284
+    },
+    {
       "postid": 189785442271631,
       "text": "U.S. Stocks Climb as Santa Rally Window Opens - WSJ",
       "post_text": "U.S. Stocks Climb as Santa Rally Window Opens WSJ",
@@ -121,6 +189,40 @@
       "negative": 0.011635,
       "neutral": 0.024272,
       "confidence": 0.964093
+    },
+    {
+      "postid": 184714066343991,
+      "text": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply - Yahoo Finance",
+      "post_text": "Rare earth stocks sink as US-China trade truce extension eases worries of global supply Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNazN3RHowSUtGbWExUGRiX3ZBMTFQNFFraU8yUmNOd3ZEQUpfdXE1Y3Q1UFk3UVZuVVBDSmdYRi03TVA1N2ktXzZMSkNXZ0ZWQS04aFBBTXluclFYUlpUaldFdGJvZUx2bW93NHozUUcyQ1lBYUdRRndYbmxWaHVFTXF3U0pBSFdJODFRQUVweEpsY05iMjBnZkV1WjRZZlJuczZJR1pMdUdGNnRBdGxjZGNzRXNIMU1NREtINA?oc=5",
+      "tickers": "",
+      "positive": 0.080302,
+      "negative": 0.879549,
+      "neutral": 0.040149,
+      "confidence": 0.879549
+    },
+    {
+      "postid": 180171439734033,
+      "text": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension - Nasdaq",
+      "post_text": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension Nasdaq",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
+      "tickers": "",
+      "positive": 0.952599,
+      "negative": 0.012956,
+      "neutral": 0.034444,
+      "confidence": 0.952599
     },
     {
       "postid": 155208966136704,
@@ -208,6 +310,23 @@
       "confidence": 0.964721
     },
     {
+      "postid": 61601553497917,
+      "text": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends. - Nasdaq",
+      "post_text": "The Stock Market Did Something This Fall That Only 8 Other Years Out of 76 Can Match. History Says How December Usually Ends. Nasdaq",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbERCT3gwblh6OGRya2hmOUNjdHAwWW5GZVJMVXJ5OXh4b1ZrTGZKTTRLWndsQllDSXlqUjkzcU81NVVrcEdmdUJVYWdCbVpqazF3V1VNbGpfRWlYcXlQVHdKbnRZcUFQTTkzRFBGT2hpaFJITVRGQ29hVTNXWE9ram55VV9VTjZoVmpmRFNuOXpSVE1TV2FJaGlZXzZ1aFNud1llX2F6c1lOTEZWR0JERUNGQUtfeG8?oc=5",
+      "tickers": "",
+      "positive": 0.006037,
+      "negative": 0.047807,
+      "neutral": 0.946156,
+      "confidence": 0.946156
+    },
+    {
       "postid": 57520310954194,
       "text": "Weekly Markets Wrap: Stocks Rise 1.7% as Communication Services and Tech Gains - Morningstar",
       "post_text": "Weekly Markets Wrap: Stocks Rise 1.7% as Communication Services and Tech Gains Morningstar",
@@ -225,26 +344,43 @@
       "confidence": 0.962728
     },
     {
-      "postid": 35260593893875,
-      "text": "META_TITLE_QUOTE - Yahoo Finance",
-      "post_text": "META_TITLE_QUOTE Yahoo Finance",
+      "postid": 56292747685894,
+      "text": "Rare-Earth Stocks Rebound on Trump’s Pledge to Sign Chip Export Bill - Barron's",
+      "post_text": "Rare-Earth Stocks Rebound on Trump’s Pledge to Sign Chip Export Bill Barron's",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-24",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-      "tickers": "META",
-      "positive": 0.010018,
-      "negative": 0.007176,
-      "neutral": 0.982807,
-      "confidence": 0.982807
+      "publisher": "Barron's",
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUlFsbW9aTmttaUY4dTR4X0JHbFV3N24zSDlicUN5enNBMTNfdW5CYWRFOXV2UFZUd3hmWHRnSDVOZWM0MjZJYkR6R2FncGJiNDFSRWNOWWNVRzhyOGhGWFZsOG43Z2c3Q3RBM1BkdzFaR2ROcHVGSFhZTkllZUlDTjRoYlVXWWJpZ2c?oc=5",
+      "tickers": "",
+      "positive": 0.96046,
+      "negative": 0.016793,
+      "neutral": 0.022747,
+      "confidence": 0.96046
+    },
+    {
+      "postid": 33392031998603,
+      "text": "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
+      "post_text": "Investors feel holiday cheer, lifting stocks. But how long will the good times last? CBS News",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWFRxY3BRTVlGMDFSR3pGVWNENjlCbzRKUlVOdFF3RnNnLTJsV1JSR2JENWRNSW5GY0hEQjRQc1U3SWp4WGE1YVZta0wwdjd1MTN0Z1pKelRieUlnVk9FVkFKblZzOXhTX3o4MXZfZUthVzA?oc=5",
+      "tickers": "",
+      "positive": 0.833469,
+      "negative": 0.012033,
+      "neutral": 0.154498,
+      "confidence": 0.833469
     },
     {
       "postid": 272266763541672,
-      "text": "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban - Barron's",
-      "post_text": "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban Barron's",
+      "text": "China Could Ban Rare-Earth Exports. These 3 U.S.-backed Mining Stocks Are Surging. - Barron's",
+      "post_text": "China Could Ban Rare-Earth Exports. These 3 U.S.-backed Mining Stocks Are Surging. Barron's",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-23",
@@ -253,10 +389,10 @@
       "publisher": "Barron's",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
       "tickers": "",
-      "positive": 0.663228,
-      "negative": 0.076454,
-      "neutral": 0.260317,
-      "confidence": 0.663228
+      "positive": 0.079971,
+      "negative": 0.586255,
+      "neutral": 0.333774,
+      "confidence": 0.586255
     },
     {
       "postid": 268006397534006,
@@ -429,38 +565,21 @@
       "confidence": 0.67759
     },
     {
-      "postid": 96787346637281,
-      "text": "My Top Dividend Stocks to Buy for 2027 - The Motley Fool",
-      "post_text": "My Top Dividend Stocks to Buy for 2027 The Motley Fool",
+      "postid": 113115010180385,
+      "text": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
+      "post_text": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-23",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLXlwVHRLd0VaNi02LW1pUWI5UDdCSDVvQmpVWmgyUE1CMmJQTi1ZNlRoTlZsVDl2dWdFY29hM1BMcy10eEsySW00bFJSWnFaQUtsWFI1bzBzZlU4a2xXd1FkVndkQTcycFVOano4QWJoTExOTmlMcWVUckhiMGU5Y1pHVEFIZU9N?oc=5",
+      "publisher": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
       "tickers": "",
-      "positive": 0.015655,
-      "negative": 0.012783,
-      "neutral": 0.971562,
-      "confidence": 0.971562
-    },
-    {
-      "postid": 94696805074344,
-      "text": "Rare earth stocks jump on prospects of US-China trade tension flare-up - Yahoo Finance",
-      "post_text": "Rare earth stocks jump on prospects of US-China trade tension flare-up Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-23",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTBNRFZWZE1ILTJYZWQxX2hsRHFtVG9nTHdlUHQxU1Fvc2p0Mjg0S1hmdmFkS0IyTjFFU1Q4V3F2UnBFUmtvQU14YjNHWXNMQy1xVXAzZkZ4ODI3MTdJZnYwcXpPNEdMazlZcm83UF83MGNIZmFWQ19zX2NwQVEyQUNiYm8zdVczRV9RNGFCTk9NVGNjSzRRVm9hMGxjLUM1WFlJYm0yR2JFVHNtcGNqenJaSWs2MUdFMGR1OUFMNTBIRm41R0E?oc=5",
-      "tickers": "",
-      "positive": 0.9572,
-      "negative": 0.022145,
-      "neutral": 0.020655,
-      "confidence": 0.9572
+      "positive": 0.854156,
+      "negative": 0.014691,
+      "neutral": 0.131152,
+      "confidence": 0.854156
     },
     {
       "postid": 81353827915487,
@@ -820,23 +939,6 @@
       "confidence": 0.949456
     },
     {
-      "postid": 113115010180385,
-      "text": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
-      "post_text": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap Bloomberg.com",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-22",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-      "tickers": "",
-      "positive": 0.854156,
-      "negative": 0.014691,
-      "neutral": 0.131152,
-      "confidence": 0.854156
-    },
-    {
       "postid": 69402149548024,
       "text": "Consumer confidence slumps amid stock market setback: Conference Board - CFO Dive",
       "post_text": "Consumer confidence slumps amid stock market setback: Conference Board CFO Dive",
@@ -886,6 +988,23 @@
       "negative": 0.65796,
       "neutral": 0.312233,
       "confidence": 0.65796
+    },
+    {
+      "postid": 61123538559271,
+      "text": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. - The Motley Fool",
+      "post_text": "Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My No. 4. The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-22",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUkwQXhSMFQxUVdsTHJHUk5hMUt0YTZycEFXcFl6QVFJcjEzellTMG9abUw1eDFxc0VFR2o3SFFPZzZCVnBaU0lyNi1tM3RtN0F0T2pqazJldUppbWlQZ0JhVVRTWUJNQ2xyd19HOENLYzRaQ0ZVSXk0Y0JzZzNkLUJWcVRabGVBczRmc0VLQ1Z1NDJkRHNVcEx1U052ZVNXWC1ZdHNsWENUTmdteVctV3RGOG9ZUQ?oc=5",
+      "tickers": "",
+      "positive": 0.368692,
+      "negative": 0.008662,
+      "neutral": 0.622646,
+      "confidence": 0.622646
     },
     {
       "postid": 42166284644865,
@@ -956,6 +1075,23 @@
       "confidence": 0.973642
     },
     {
+      "postid": 174963907770974,
+      "text": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them - CNBC",
+      "post_text": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them CNBC",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGxLd2J3OTVFSEZyemthNElsSXM0cENISzVuOXIwSE8zNHJmRnVGRlNkWVk1dVpaUU1JcTV4SHlPN0JFUVFqclMtRnhhVkJQek56Q1JlTkJuN2pmQUtjSkZaTV8tRXltTHRoOUVxOEtRVnI4aW4yVkc2SU5Gb2VudERJczM1RzA2MUdJY0dEUlJ1WWw2M0R1a2xYdjJrcFRCYktRb3NOUDRTSlFhTDVybGs4TE9LZVZ0T3c?oc=5",
+      "tickers": "",
+      "positive": 0.022036,
+      "negative": 0.049832,
+      "neutral": 0.928132,
+      "confidence": 0.928132
+    },
+    {
       "postid": 172747405759726,
       "text": "Stocks Climb but Tech Is Mixed - WSJ",
       "post_text": "Stocks Climb but Tech Is Mixed WSJ",
@@ -973,23 +1109,6 @@
       "confidence": 0.936053
     },
     {
-      "postid": 152092762703827,
-      "text": "Buy 4 Tech Stocks Under $10 With Solid Growth Potential for 2027 - Yahoo Finance",
-      "post_text": "Buy 4 Tech Stocks Under $10 With Solid Growth Potential for 2027 Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-21",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1BzUlBING9EaEtrR0Z6UFQyazl6aHlVYjAwdTlrRzVfWElpdGktVFdpRThCUkNDSVBEdVdKQTZNOWF0ZUxHZEJvVkN3WlhuT1ZkRzdWaUNJTDNJTTRFV2hSS2hja1BnOGlaZzJjTHBQRmdWQVBqaVZwSHBjZmVLVloxUFY2YkhxbVRhLTE0aklYdw?oc=5",
-      "tickers": "",
-      "positive": 0.905293,
-      "negative": 0.016498,
-      "neutral": 0.078208,
-      "confidence": 0.905293
-    },
-    {
       "postid": 148707964826522,
       "text": "20 Best Stocks To Buy Now For January 2027 - Forbes",
       "post_text": "20 Best Stocks To Buy Now For January 2027 Forbes",
@@ -1005,6 +1124,23 @@
       "negative": 0.026525,
       "neutral": 0.321125,
       "confidence": 0.652349
+    },
+    {
+      "postid": 106165110443867,
+      "text": "Jim Cramer names 3 crushed stocks to buy amid market sell-off - Yahoo Finance",
+      "post_text": "Jim Cramer names 3 crushed stocks to buy amid market sell-off Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaFVYWTBzVEpSdUFla0dQUTVtTzZIaDhZaF81b1NPeTNEYXMwY2UySF9xWXhIUGc1ajNDSmxDaDJOM01iMmpEZTJaNnhMR0JSTm5fWnBFdmlHXzhBbUlKeUZkMHJMWFJrdTMtdkNRVEs4cjgtSGRvZS13VjdfbWNnd09OX0QxNmJsajJ6Vk94Z3I0RjRnTmc?oc=5",
+      "tickers": "",
+      "positive": 0.034227,
+      "negative": 0.91298,
+      "neutral": 0.052792,
+      "confidence": 0.91298
     },
     {
       "postid": 103753327943393,
@@ -1092,6 +1228,23 @@
       "confidence": 0.954735
     },
     {
+      "postid": 53823525650817,
+      "text": "Stock Market News for Dec 21, 2026 - Yahoo! Finance Canada",
+      "post_text": "Stock Market News for Dec 21, 2026 Yahoo! Finance Canada",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo! Finance Canada",
+      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JMml4WEx0LVVmVVY2S2F1MVRUZ2d6Wk5jYWhOU1VhWWFSaHdiWGdGNEc4NEJEUlMwRmtTUndJTWVlaVM4VVV4cno1MGVPczgxY0JvM19SSXJfZmp5QWdEWlhFRVhWYUtTYWZobWJ1XzMtQ1V4VGFrY09hWHU3UQ?oc=5",
+      "tickers": "",
+      "positive": 0.014812,
+      "negative": 0.015217,
+      "neutral": 0.969971,
+      "confidence": 0.969971
+    },
+    {
       "postid": 46268616020374,
       "text": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist - WSJ",
       "post_text": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist WSJ",
@@ -1107,6 +1260,23 @@
       "negative": 0.016225,
       "neutral": 0.01626,
       "confidence": 0.967516
+    },
+    {
+      "postid": 45071736022609,
+      "text": "28 New 4-Star Stocks This Week - Morningstar",
+      "post_text": "28 New 4-Star Stocks This Week Morningstar",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Morningstar",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yWG5DU0dZeG9DeGxiLVp0bDl1YUdHVDJNMTgzX1Nqdmo5SzNWaFgydmNZU1ZoNkFVQlNEREp3ampRTGFmR2V6SUdNZ0F3em9SZ1VWY1RueVh5NVB5VnNyeklJVmZvX09uNHZXeXphdDBFVFk?oc=5",
+      "tickers": "",
+      "positive": 0.27987,
+      "negative": 0.017219,
+      "neutral": 0.702911,
+      "confidence": 0.702911
     },
     {
       "postid": 41774162043515,
@@ -1211,23 +1381,6 @@
       "confidence": 0.984684
     },
     {
-      "postid": 45327317476707,
-      "text": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. - The Motley Fool",
-      "post_text": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. The Motley Fool",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-20",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "The Motley Fool",
-      "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcFlmQk9rWGZycGl4UWFVMTBaLTNMSkJnNEJ6ZXpRYzlWUVl0ZHpwX1ZGVDl4eGlRUWFtcW82ZlBWUHdJSER5bGI1ZWwwbE12eEVQLW5Qc2ItVmdRd3kzU1VEWVAtSHpHOWhNZS1VdEZ3OTUwUHB3SElHa3ZwOG9jM0ZJR1QwWkR3M0o0d05hemZyNXh1Rk9IU2psSEVEYjhINzVCX2NBSXJ1eW5zanZtdEVGTmxfWTVzNUg4TDAzXzFoMlNrN2FETnhnWE56WURh?oc=5",
-      "tickers": "",
-      "positive": 0.147935,
-      "negative": 0.005743,
-      "neutral": 0.846322,
-      "confidence": 0.846322
-    },
-    {
       "postid": 37785876201876,
       "text": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It. - WSJ",
       "post_text": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It. WSJ",
@@ -1330,23 +1483,6 @@
       "confidence": 0.457019
     },
     {
-      "postid": 255912509086640,
-      "text": "Micron earnings test tech-fueled stock market rally - CNBC",
-      "post_text": "Micron earnings test tech-fueled stock market rally CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QOG5NVkhmbFdDd3NwejZaSzhZQTBpOWs5NFhVd3RXZjF3V3BpU1o2ODR3WU9MSTFtVFpGMjhrcVBvSGxxZ0h0X0FWSlV3UFZXMFRJWk1UN21nVUZhcnBJTWdNeGRydHJNWWRYZkYzM1ptME83YXNoekRn0gF_QVVfeXFMTWltcENLWndYWkU3dks3b3BSbHRuaXp4YTllWk94ZWJuZEpRZG51NEtEeE5Icm9lU0NFdS1peXZ1UllZOW1aRG1JeWQ2ZzZzY2pENm11WnE5dkw5TVNPa29waXNINFJZQjZTeGdnWXZlZEhOOU43bmlBaTNUaDhRVQ?oc=5",
-      "tickers": "MU",
-      "positive": 0.462275,
-      "negative": 0.027406,
-      "neutral": 0.51032,
-      "confidence": 0.51032
-    },
-    {
       "postid": 231425472379989,
       "text": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg.com",
       "post_text": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap Bloomberg.com",
@@ -1362,23 +1498,6 @@
       "negative": 0.895037,
       "neutral": 0.034322,
       "confidence": 0.895037
-    },
-    {
-      "postid": 222696574644787,
-      "text": "The Search for Value in the Stock Market Has Become Really Weird - WSJ",
-      "post_text": "The Search for Value in the Stock Market Has Become Really Weird WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPX1BPU1JtNVkwd2pCN29nMEhHQ2V3bDg0a1FWWWZjbnJUTHpXX3NPTTBpQTJuN0hmRmdTVktLWnZ4clBlV2VYUlFQeV95NlI1WFQ5cnU3Wjk1N21xTlhxUy1QeEljay1QelRrNlUxY3hBcXdRWVNEYm9CYjJhVWtIUXBsQmQ3NDIxMDRELUxpamxZOU02cm1tQVVTSEZRVldPc0Q0MGV4ME15d1RB?oc=5",
-      "tickers": "",
-      "positive": 0.039494,
-      "negative": 0.348725,
-      "neutral": 0.611781,
-      "confidence": 0.611781
     },
     {
       "postid": 221316571305314,
@@ -1415,23 +1534,6 @@
       "confidence": 0.914016
     },
     {
-      "postid": 160678751256748,
-      "text": "Micron earnings were not an 'absolute blowout': Analyst - CNBC",
-      "post_text": "Micron earnings were not an 'absolute blowout': Analyst CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUl9YS2N5UGpvSW05MVp1ZkpiYWhrcWw1cnlNbWtLekk2dlVQVVVWR3l0YjEzU0dLMTJ1YWNYLXZPcUdyUFE4N1FNSklta1I1a2M2QVdVOUhKaG54TWZQemJFSXl3ZFBLT3VKU1dOM0dnbUVrd1BQQU1od1pPMTZNUGhjWEhQb0EzYlJESDBBTnFqd2pnNEc4bmdOZw?oc=5",
-      "tickers": "MU",
-      "positive": 0.24662,
-      "negative": 0.037519,
-      "neutral": 0.715861,
-      "confidence": 0.715861
-    },
-    {
       "postid": 152510024825352,
       "text": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally - Barron's",
       "post_text": "Carnival Earnings Just Gave the Signal for Cruise Stocks to Rally Barron's",
@@ -1449,23 +1551,6 @@
       "confidence": 0.95722
     },
     {
-      "postid": 100450109869257,
-      "text": "The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance",
-      "post_text": "The stock market just staged a monster rally. Don't believe the hype. Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEN1RWdCTWhNX0ExQU1vMWkwM0pxR1dsQjJGU0NiOXJsV3BHblJPMmRTTkZkNnZtTWUzRWwzbjVWc2NSQkNUbk4tSmRrdkFnNkttUGplRDRXNFNnd1pfTXE2V2VidG5ha3I3QVN2SG45bWxxWGNKMHVDbjVCMEk5QnJ5dkw5cW9MdDFMd1NicHVfT3ZTQjhKQmFDZTN4WGVNX0M3aWUwZEtxeW4wX3lWd1BTTW5wcWNUOXZxb3YxWkg?oc=5",
-      "tickers": "",
-      "positive": 0.052632,
-      "negative": 0.022545,
-      "neutral": 0.924823,
-      "confidence": 0.924823
-    },
-    {
       "postid": 99277069703647,
       "text": "Decent Resilience Despite Higher Stocks - Mortgage News Daily",
       "post_text": "Decent Resilience Despite Higher Stocks Mortgage News Daily",
@@ -1481,40 +1566,6 @@
       "negative": 0.019324,
       "neutral": 0.141563,
       "confidence": 0.839113
-    },
-    {
-      "postid": 84290908831326,
-      "text": "Earnings Beat Tests The Costco Stock Case - Yahoo Finance",
-      "post_text": "Earnings Beat Tests The Costco Stock Case Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd01jOV92cXJLWlU5REVKYXZDOGdzVF9OckxLRnh5MkdvOVVPNDM1YXNmMkpFUG9tYjI3S2ppck9oT2FEQWJCZ1ZOd1NWT09OYzJJTlhZb0JfWE1aWXYwcklnQnJidEI4TUNlSG13SWNLRm1BUHFKSG05RjlhVTFTT2NxaTV3WHVEbVBvYTFZSHJ6eV9EWDBfRmthazZGQQ?oc=5",
-      "tickers": "COST",
-      "positive": 0.883508,
-      "negative": 0.020173,
-      "neutral": 0.096318,
-      "confidence": 0.883508
-    },
-    {
-      "postid": 83036850955151,
-      "text": "China stocks lose their lustre as AI euphoria gives way to hard reality - Reuters",
-      "post_text": "China stocks lose their lustre as AI euphoria gives way to hard reality Reuters",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
-      "tickers": "",
-      "positive": 0.018797,
-      "negative": 0.893953,
-      "neutral": 0.08725,
-      "confidence": 0.893953
     },
     {
       "postid": 81540909688237,
@@ -1585,23 +1636,6 @@
       "confidence": 0.945307
     },
     {
-      "postid": 65446355672861,
-      "text": "Cheap Stocks Are Now More Expensive Than Expensive Stocks - WSJ",
-      "post_text": "Cheap Stocks Are Now More Expensive Than Expensive Stocks WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObnViLTZHb0xsWjlNOF9qS08xMVVLZFd1TDlzZUllQmYzYjdRMjM0VVJvT2ljRmdmLVdnRDAyS3NsNFdjaFFZY0liV25VT3RxOEVmWGxleUhLOXE1X2dzN0NjdG9OdXpYWS1namJWU1RIZ1hGOUVvM2FNaGQ1OGFqODNpclpEeXlSclc1RVFBdHlNWXJWYXZtTmlWTG4xbHlKT090ZnNFTQ?oc=5",
-      "tickers": "",
-      "positive": 0.408816,
-      "negative": 0.268964,
-      "neutral": 0.32222,
-      "confidence": 0.408816
-    },
-    {
       "postid": 57832184198748,
       "text": "Micron (MU) Q1 2027 Earnings Call Transcript - The Motley Fool",
       "post_text": "Micron (MU) Q1 2027 Earnings Call Transcript The Motley Fool",
@@ -1617,23 +1651,6 @@
       "negative": 0.008596,
       "neutral": 0.985966,
       "confidence": 0.985966
-    },
-    {
-      "postid": 52574238892869,
-      "text": "7 'Decimated' AI Stocks Now A Screaming Buy, Analysts Say - Investor's Business Daily",
-      "post_text": "7 'Decimated' AI Stocks Now A Screaming Buy, Analysts Say Investor's Business Daily",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Investor's Business Daily",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2MyM3Y3d0NKWHRXMjBMQ3lUbmdSZnNnTUR4NzFxaUlaTUsydmFRSWxPbHRBcG90aGtWblpLTGYyc0RJMU45QzMyRTN1QmpvWFB2U1pZeERuY29SWE5EdW9YTlhPOW1LeWJ4OHdpOEszMHBPb0xoY0JGOXlVXzkzYk9vc3JSMXFPWGxia1BFdEhFYTQ1dGZr?oc=5",
-      "tickers": "",
-      "positive": 0.06266,
-      "negative": 0.847279,
-      "neutral": 0.090061,
-      "confidence": 0.847279
     },
     {
       "postid": 41221481098670,
@@ -1668,23 +1685,6 @@
       "negative": 0.012313,
       "neutral": 0.014213,
       "confidence": 0.973475
-    },
-    {
-      "postid": 29342427588627,
-      "text": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-      "post_text": "Stocks close higher for third day but Micron weighs on chip rally Reuters",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-18",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Reuters",
-      "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-      "tickers": "MU",
-      "positive": 0.913206,
-      "negative": 0.047924,
-      "neutral": 0.03887,
-      "confidence": 0.913206
     },
     {
       "postid": 15006991014299,
