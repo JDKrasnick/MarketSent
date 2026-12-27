@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T21:54:18.600690Z",
+  "generated_at": "2026-12-27T05:51:08.381991Z",
   "sources": [
     {
       "id": "reddit",
@@ -13,9 +13,10 @@
     {
       "id": "google_news",
       "name": "Google News",
-      "status": "ok",
+      "status": "stale",
       "item_count": 100,
-      "updated_at": "2026-12-26T21:54:18.600690Z"
+      "updated_at": "2026-12-26T21:54:18.600690Z",
+      "message": "HTTP Error 429: Too Many Requests"
     }
   ],
   "count": 197,
@@ -51,8 +52,8 @@
       "tickers": "",
       "positive": 0.488258,
       "negative": 0.019271,
-      "neutral": 0.492471,
-      "confidence": 0.492471
+      "neutral": 0.49247,
+      "confidence": 0.49247
     },
     {
       "postid": 157968667800674,
@@ -83,10 +84,10 @@
       "publisher": "Nasdaq",
       "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOODNIX210eVlJVVNuU19fV3E3M085T2dSRlY5dTdYa21tMGFpODRwekhSM01OcWJHeDhNTHhJVDkxN0FlLXVTdTRnWEx2NG1xZmMyQkFaaTQybDdzek1LTEpDZzAyVFdvM2EwbU9jYzBUa1VSMzZMVVgycHozbGNZY2lR?oc=5",
       "tickers": "",
-      "positive": 0.730901,
+      "positive": 0.7309,
       "negative": 0.046251,
-      "neutral": 0.222848,
-      "confidence": 0.730901
+      "neutral": 0.222849,
+      "confidence": 0.7309
     },
     {
       "postid": 108132892112090,
@@ -152,9 +153,9 @@
       "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3k4ZVptNHExTTlXbTc5LXBSYjJjVG1qMGljZk4xVGFPUkdBRWQ2TEhLN2FLSU8xM1hSdWtsMUxQcW5xWmpHRS1ucG1IUk9MMGNNTXFldGJJSTc2M3pTR3kyaDdMYktPbnhuODBsYlhxMkxFV3hrMlZUNkJXT2dqT1RVbXFxMzludnRuVVNiQVd0ZEQ4RnB6Y0V1a0xEM0MyektrdTJmRQ?oc=5",
       "tickers": "",
       "positive": 0.055671,
-      "negative": 0.475512,
+      "negative": 0.475511,
       "neutral": 0.468818,
-      "confidence": 0.475512
+      "confidence": 0.475511
     },
     {
       "postid": 280779562684566,
@@ -323,8 +324,8 @@
       "tickers": "",
       "positive": 0.080476,
       "negative": 0.040459,
-      "neutral": 0.879066,
-      "confidence": 0.879066
+      "neutral": 0.879065,
+      "confidence": 0.879065
     },
     {
       "postid": 100074769924148,
@@ -338,10 +339,10 @@
       "publisher": "Yahoo Finance",
       "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWRDME02ZUZNU280dGFNb21qMDVKYkE3ZVFUZ2tEdUEtQXhaWFdYSV85TEJ1d3hOSVhkZm5DNmlHSWJEaEJUX3Jpd1NPY1RkZ1B4TC1YaldVUDVRb1NVb3UyVjVRc1NuN0JvQjE2M1ZFVldJR0FiSWlmdHNydXhlbk5mdmF4NzE5a19UMHVyclZ5UQ?oc=5",
       "tickers": "T",
-      "positive": 0.917755,
+      "positive": 0.917754,
       "negative": 0.015972,
       "neutral": 0.066274,
-      "confidence": 0.917755
+      "confidence": 0.917754
     },
     {
       "postid": 79726298792236,
@@ -391,7 +392,7 @@
       "tickers": "",
       "positive": 0.577994,
       "negative": 0.062473,
-      "neutral": 0.359533,
+      "neutral": 0.359534,
       "confidence": 0.577994
     },
     {
@@ -408,8 +409,8 @@
       "tickers": "",
       "positive": 0.013667,
       "negative": 0.012768,
-      "neutral": 0.973564,
-      "confidence": 0.973564
+      "neutral": 0.973565,
+      "confidence": 0.973565
     },
     {
       "postid": 227467308088817,
@@ -629,8 +630,8 @@
       "tickers": "",
       "positive": 0.124511,
       "negative": 0.05928,
-      "neutral": 0.81621,
-      "confidence": 0.81621
+      "neutral": 0.816209,
+      "confidence": 0.816209
     },
     {
       "postid": 96216896626913,
@@ -729,10 +730,10 @@
       "publisher": "Barron's",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
       "tickers": "",
-      "positive": 0.079971,
-      "negative": 0.586255,
+      "positive": 0.07997,
+      "negative": 0.586256,
       "neutral": 0.333774,
-      "confidence": 0.586255
+      "confidence": 0.586256
     },
     {
       "postid": 268006397534006,
@@ -848,10 +849,10 @@
       "publisher": "Seeking Alpha",
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGxJd1BQdjU5OUtDQ3loQTh2b0hLQmRWYkYxMjh6OFFRakJkQzJ1eEphZFh2endQaEJBSHNiZGR0d3p5MV9kUm9RU1RxdTVnQVlLVlpsZEdiTWMyRFdoLTdWc2Z1azg2dGlHMTZYbGI2VGd0cEpyMTJyMzRhQ0Q5a2tBSTlla210U2NSQXhmUF9TcjRRbzhWYS1EbzltU1AzSGc?oc=5",
       "tickers": "",
-      "positive": 0.49891,
+      "positive": 0.498909,
       "negative": 0.024466,
-      "neutral": 0.476624,
-      "confidence": 0.49891
+      "neutral": 0.476625,
+      "confidence": 0.498909
     },
     {
       "postid": 158429384586479,
@@ -918,7 +919,7 @@
       "tickers": "",
       "positive": 0.854156,
       "negative": 0.014691,
-      "neutral": 0.131152,
+      "neutral": 0.131153,
       "confidence": 0.854156
     },
     {
@@ -933,10 +934,10 @@
       "publisher": "Yahoo Finance",
       "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnZnM0U5UGlBVVRLV1JPYTZMYmY4LU96X25RLVFfMWFMelF2LTlDUzZKNWFXYk52OUtBQ2dMSmVUYzF4Rjk0U0Y3N3dwY0FMZ2RoTXcxUlZoTFZSS3R6ZWtyQWNJN3hOVVRibnNQdnNOd3oyNjRBUG9lbDBuT19NTU9vQ2hHd3RDTGxEU19R?oc=5",
       "tickers": "NVDA",
-      "positive": 0.901125,
+      "positive": 0.901126,
       "negative": 0.021083,
       "neutral": 0.077792,
-      "confidence": 0.901125
+      "confidence": 0.901126
     },
     {
       "postid": 78337660228399,
@@ -986,7 +987,7 @@
       "tickers": "",
       "positive": 0.011639,
       "negative": 0.698916,
-      "neutral": 0.289446,
+      "neutral": 0.289445,
       "confidence": 0.698916
     },
     {
@@ -1086,7 +1087,7 @@
       "publisher": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmE1RjVHOUlibmRpQWNpdjFMZEd4bm9tcW5Yd3lDWGxCRnEwU05Tc0F4azZZZE9iZVpna0xMTURYcG80dzRZMWtxV0QzMDdleG0yTTIxM3RoSmNXck45M1hmdFBFVkMwMFR4NWdkeFpSOFA3YWZCUkZiMFlfMnNxd05idkRIeFFsZXdHcW9Pa3ZnM2VSRlJvQnpHcTFXYkd1cXpzaF9SSkhxQVZOWjFZQTZpektoZw?oc=5",
       "tickers": "",
-      "positive": 0.381293,
+      "positive": 0.381294,
       "negative": 0.008622,
       "neutral": 0.610085,
       "confidence": 0.610085
@@ -1205,10 +1206,10 @@
       "publisher": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN3pwaUMydHBnb1ZKQmh2NlBaTlRzR3lMdTBfN3dLUS1oVzNadTZZOFRGMHdZekVfbTF2dVNuaUNXWmdZOUtaOHpQaUl1eklNMXVILWVDOTJaQWJYWHRnSkJoNjZ6LVg3VW5iMVh1OWo3WVlCXzdsVV81QnMzSy1nVHNic3VGZjVEc3piblpmdDB2ODk1anRWRjhCcDAtaUhzWEQ4dkVYdkZtQWRGMEk2SkV4SV9NQQ?oc=5",
       "tickers": "",
-      "positive": 0.39585,
+      "positive": 0.395849,
       "negative": 0.00882,
-      "neutral": 0.595331,
-      "confidence": 0.595331
+      "neutral": 0.595332,
+      "confidence": 0.595332
     },
     {
       "postid": 204585681735006,
@@ -1240,9 +1241,9 @@
       "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDM?oc=5",
       "tickers": "",
       "positive": 0.029337,
-      "negative": 0.949456,
+      "negative": 0.949455,
       "neutral": 0.021207,
-      "confidence": 0.949456
+      "confidence": 0.949455
     },
     {
       "postid": 156014394167763,
@@ -1258,7 +1259,7 @@
       "tickers": "",
       "positive": 0.512679,
       "negative": 0.008168,
-      "neutral": 0.479154,
+      "neutral": 0.479153,
       "confidence": 0.512679
     },
     {
@@ -1343,7 +1344,7 @@
       "tickers": "NVDA",
       "positive": 0.029807,
       "negative": 0.65796,
-      "neutral": 0.312233,
+      "neutral": 0.312234,
       "confidence": 0.65796
     },
     {
@@ -1358,10 +1359,10 @@
       "publisher": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUkwQXhSMFQxUVdsTHJHUk5hMUt0YTZycEFXcFl6QVFJcjEzellTMG9abUw1eDFxc0VFR2o3SFFPZzZCVnBaU0lyNi1tM3RtN0F0T2pqazJldUppbWlQZ0JhVVRTWUJNQ2xyd19HOENLYzRaQ0ZVSXk0Y0JzZzNkLUJWcVRabGVBczRmc0VLQ1Z1NDJkRHNVcEx1U052ZVNXWC1ZdHNsWENUTmdteVctV3RGOG9ZUQ?oc=5",
       "tickers": "",
-      "positive": 0.368692,
+      "positive": 0.368691,
       "negative": 0.008662,
-      "neutral": 0.622646,
-      "confidence": 0.622646
+      "neutral": 0.622647,
+      "confidence": 0.622647
     },
     {
       "postid": 42166284644865,
@@ -1411,7 +1412,7 @@
       "tickers": "",
       "positive": 0.033686,
       "negative": 0.636795,
-      "neutral": 0.329518,
+      "neutral": 0.329519,
       "confidence": 0.636795
     },
     {
@@ -1461,7 +1462,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFRyQXI5cFVEOTVQNUY4eFRRQjlFemtwREk5Ukd3LXlhZXlTTFZ1dWJfandob0xaTnp0MDcycTNlR3A0ay1nRFZhWjAxd0JiVjhFUEJGWTZEZWNCS1k1eW41d2h3czh2dWRDSWRpNkdyM213dW56NlVDNTJJS0ExTVoxUGZfQmRoVWZZ?oc=5",
       "tickers": "",
       "positive": 0.652349,
-      "negative": 0.026525,
+      "negative": 0.026526,
       "neutral": 0.321125,
       "confidence": 0.652349
     },
@@ -1666,8 +1667,8 @@
       "tickers": "",
       "positive": 0.010968,
       "negative": 0.004054,
-      "neutral": 0.984978,
-      "confidence": 0.984978
+      "neutral": 0.984979,
+      "confidence": 0.984979
     },
     {
       "postid": 145152429313718,
@@ -1733,7 +1734,7 @@
       "source_url": "https://www.reddit.com/r/StockMarket/comments/1xxqkww/nvidia_deliberately_kept_gpu_prices_high_through/",
       "tickers": "NVDA",
       "positive": 0.098867,
-      "negative": 0.112569,
+      "negative": 0.112568,
       "neutral": 0.788565,
       "confidence": 0.788565
     },
@@ -1784,9 +1785,9 @@
       "source_url": "https://www.reddit.com/r/StockMarket/comments/1xy0snq/another_dip/",
       "tickers": "",
       "positive": 0.168086,
-      "negative": 0.622598,
+      "negative": 0.622599,
       "neutral": 0.209315,
-      "confidence": 0.622598
+      "confidence": 0.622599
     },
     {
       "postid": 155172218547909,
@@ -1800,10 +1801,10 @@
       "publisher": "r/stocks",
       "source_url": "https://www.reddit.com/r/stocks/comments/1xxrrkb/breaking_trump_signals_support_for_jensen_huangs/",
       "tickers": "NVDA,AAPL",
-      "positive": 0.713694,
+      "positive": 0.713696,
       "negative": 0.023305,
-      "neutral": 0.263001,
-      "confidence": 0.713694
+      "neutral": 0.262999,
+      "confidence": 0.713696
     },
     {
       "postid": 149507710685068,
@@ -1886,7 +1887,7 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xxceyf/if_you_went_allin_on_a_random_sp_500_company_on/",
       "tickers": "AAPL",
       "positive": 0.020737,
-      "negative": 0.158186,
+      "negative": 0.158187,
       "neutral": 0.821076,
       "confidence": 0.821076
     },
@@ -2005,9 +2006,9 @@
       "source_url": "https://www.reddit.com/r/stocks/comments/1xw124v/instead_of_lowering_gpu_prices_former_nvidia_ceo/",
       "tickers": "NVDA,TSM",
       "positive": 0.270747,
-      "negative": 0.560395,
+      "negative": 0.560394,
       "neutral": 0.168859,
-      "confidence": 0.560395
+      "confidence": 0.560394
     },
     {
       "postid": 268102564005212,
@@ -2090,9 +2091,9 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xvs7mp/ceo_affairs_are_bullish/",
       "tickers": "",
       "positive": 0.04982,
-      "negative": 0.26081,
-      "neutral": 0.68937,
-      "confidence": 0.68937
+      "negative": 0.260811,
+      "neutral": 0.689369,
+      "confidence": 0.689369
     },
     {
       "postid": 77610899763073,
@@ -2108,8 +2109,8 @@
       "tickers": "NVDA",
       "positive": 0.009325,
       "negative": 0.087748,
-      "neutral": 0.902927,
-      "confidence": 0.902927
+      "neutral": 0.902926,
+      "confidence": 0.902926
     },
     {
       "postid": 68038711029045,
@@ -2244,8 +2245,8 @@
       "tickers": "",
       "positive": 0.015388,
       "negative": 0.013712,
-      "neutral": 0.970899,
-      "confidence": 0.970899
+      "neutral": 0.9709,
+      "confidence": 0.9709
     },
     {
       "postid": 225819913913231,
@@ -2482,7 +2483,7 @@
       "tickers": "NVDA",
       "positive": 0.04777,
       "negative": 0.716046,
-      "neutral": 0.236183,
+      "neutral": 0.236184,
       "confidence": 0.716046
     },
     {
@@ -2516,8 +2517,8 @@
       "tickers": "NVDA,INTC",
       "positive": 0.009436,
       "negative": 0.041619,
-      "neutral": 0.948944,
-      "confidence": 0.948944
+      "neutral": 0.948945,
+      "confidence": 0.948945
     },
     {
       "postid": 157927164844,
@@ -2651,9 +2652,9 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xuf5x9/shooters_shoot/",
       "tickers": "",
       "positive": 0.031163,
-      "negative": 0.076396,
-      "neutral": 0.892441,
-      "confidence": 0.892441
+      "negative": 0.076395,
+      "neutral": 0.892442,
+      "confidence": 0.892442
     },
     {
       "postid": 147926893836549,
@@ -2838,7 +2839,7 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xtzw2g/it_wasnt_me_ft_jensen/",
       "tickers": "",
       "positive": 0.008652,
-      "negative": 0.199934,
+      "negative": 0.199933,
       "neutral": 0.791414,
       "confidence": 0.791414
     },
@@ -2856,7 +2857,7 @@
       "tickers": "",
       "positive": 0.60951,
       "negative": 0.007962,
-      "neutral": 0.382528,
+      "neutral": 0.382527,
       "confidence": 0.60951
     },
     {
@@ -2873,8 +2874,8 @@
       "tickers": "",
       "positive": 0.076918,
       "negative": 0.006193,
-      "neutral": 0.916889,
-      "confidence": 0.916889
+      "neutral": 0.916888,
+      "confidence": 0.916888
     },
     {
       "postid": 37765416964804,
@@ -2974,9 +2975,9 @@
       "source_url": "https://www.reddit.com/r/stocks/comments/1xuddr7/nvidia_ceo_jensen_huang_is_stepping_down_as_ceo/",
       "tickers": "NVDA",
       "positive": 0.011295,
-      "negative": 0.266659,
-      "neutral": 0.722046,
-      "confidence": 0.722046
+      "negative": 0.26666,
+      "neutral": 0.722045,
+      "confidence": 0.722045
     },
     {
       "postid": 664420318012,
@@ -3009,8 +3010,8 @@
       "tickers": "",
       "positive": 0.159319,
       "negative": 0.00643,
-      "neutral": 0.83425,
-      "confidence": 0.83425
+      "neutral": 0.834251,
+      "confidence": 0.834251
     },
     {
       "postid": 257324630697409,
@@ -3075,10 +3076,10 @@
       "publisher": "r/wallstreetbets",
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xts8tm/its_been_a_good_year/",
       "tickers": "MA,MSFT,NVDA,V",
-      "positive": 0.810584,
+      "positive": 0.810583,
       "negative": 0.014621,
-      "neutral": 0.174795,
-      "confidence": 0.810584
+      "neutral": 0.174796,
+      "confidence": 0.810583
     },
     {
       "postid": 186597013022203,
@@ -3094,7 +3095,7 @@
       "tickers": "NVDA",
       "positive": 0.011511,
       "negative": 0.926476,
-      "neutral": 0.062013,
+      "neutral": 0.062012,
       "confidence": 0.926476
     },
     {
@@ -3110,7 +3111,7 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xtxjmd/anyone_else_find_the_timing_of_these_jensen/",
       "tickers": "",
       "positive": 0.007551,
-      "negative": 0.015394,
+      "negative": 0.015393,
       "neutral": 0.977056,
       "confidence": 0.977056
     },
@@ -3144,9 +3145,9 @@
       "source_url": "https://www.reddit.com/r/stocks/comments/1xtvvn1/nvidia_stock_slides_after_nyt_report_alleges/",
       "tickers": "NVDA",
       "positive": 0.077176,
-      "negative": 0.871251,
+      "negative": 0.87125,
       "neutral": 0.051573,
-      "confidence": 0.871251
+      "confidence": 0.87125
     },
     {
       "postid": 103342944077037,
@@ -3213,8 +3214,8 @@
       "tickers": "",
       "positive": 0.09711,
       "negative": 0.230812,
-      "neutral": 0.672077,
-      "confidence": 0.672077
+      "neutral": 0.672078,
+      "confidence": 0.672078
     },
     {
       "postid": 31134173543282,
