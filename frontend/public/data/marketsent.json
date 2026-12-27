@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-27T05:51:08.381991Z",
+  "generated_at": "2026-12-27T13:25:24.109969Z",
   "sources": [
     {
       "id": "reddit",
@@ -13,14 +13,47 @@
     {
       "id": "google_news",
       "name": "Google News",
-      "status": "stale",
+      "status": "ok",
       "item_count": 100,
-      "updated_at": "2026-12-26T21:54:18.600690Z",
-      "message": "HTTP Error 429: Too Many Requests"
+      "updated_at": "2026-12-27T13:25:24.109969Z"
     }
   ],
   "count": 197,
   "posts": [
+    {
+      "postid": 173267385895904,
+      "text": "12 Days of Christmas? 12 Stocks That Are Gifts for 2027. - Barron's",
+      "post_text": "12 Days of Christmas? 12 Stocks That Are Gifts for 2027. Barron's",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-27",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Barron's",
+      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTdwbGNfSWVndkRKd004bG9ZNGRVdW9QRWNSTUEyZWFkeVlYSzZ2Y29DVWJyMDFWVDdyajN3QktuT3NzbVNrUjl4YkRQVmhRR1VSWl9rUEFra1g4TlN4UzhacUF2N2hScTdHSF9laDBBRk9NM2lyVUVJcTA0UHdTN093Zw?oc=5",
+      "tickers": "",
+      "positive": 0.007269,
+      "negative": 0.005979,
+      "neutral": 0.986752,
+      "confidence": 0.986752
+    },
+    {
+      "postid": 70749002242392,
+      "text": "Wall Street’s value stocks beat growth by widest margin in decades - Financial Times",
+      "post_text": "Wall Street’s value stocks beat growth by widest margin in decades Financial Times",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-27",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Financial Times",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdlN3cGVfMjBjZEhYcDJHVWNjQXlHM0hYWU9GTUtGWjd1Zmhhb2NaZ2Z2SXhKX1R4bXJXUklvMFlodFVuWUlQczRhc0hXbUFqbW9mNjMxR05IbzJuZm4tTi10dTQ5OVpmNkNhN21DZklZM1AyODFucUlnakRMM0Z4YmlwbTU?oc=5",
+      "tickers": "",
+      "positive": 0.960283,
+      "negative": 0.01946,
+      "neutral": 0.020257,
+      "confidence": 0.960283
+    },
     {
       "postid": 264337121038482,
       "text": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - The Motley Fool",
@@ -52,8 +85,25 @@
       "tickers": "",
       "positive": 0.488258,
       "negative": 0.019271,
-      "neutral": 0.49247,
-      "confidence": 0.49247
+      "neutral": 0.492471,
+      "confidence": 0.492471
+    },
+    {
+      "postid": 210983437489580,
+      "text": "4 Unstoppable Growth Stocks I'm Buying Right Now for 2027 - The Motley Fool",
+      "post_text": "4 Unstoppable Growth Stocks I'm Buying Right Now for 2027 The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-26",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSU1Ib3FfU1ROTG1UZ2VpUzVBOU9wd2ZxaXNXQ1J0X0p2ZFN0RHdodU1ORzFJU19BZEFFNHNsNk9aa1ZiODRDUnMxSWRGLWRiVDd2QkdzYWt6WXZiX0hxdHIwcnY2VmRhOGdyNm9KUG5YVnBuY1JYM2RxdFZhN2t6blB3anQ1bGVLZWFoN2pEV1VKa2dxMlZRSDZhamFpeHRw?oc=5",
+      "tickers": "",
+      "positive": 0.106002,
+      "negative": 0.012102,
+      "neutral": 0.881896,
+      "confidence": 0.881896
     },
     {
       "postid": 157968667800674,
@@ -71,23 +121,6 @@
       "negative": 0.008547,
       "neutral": 0.054961,
       "confidence": 0.936492
-    },
-    {
-      "postid": 157306542887336,
-      "text": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027 - Nasdaq",
-      "post_text": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027 Nasdaq",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-26",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOODNIX210eVlJVVNuU19fV3E3M085T2dSRlY5dTdYa21tMGFpODRwekhSM01OcWJHeDhNTHhJVDkxN0FlLXVTdTRnWEx2NG1xZmMyQkFaaTQybDdzek1LTEpDZzAyVFdvM2EwbU9jYzBUa1VSMzZMVVgycHozbGNZY2lR?oc=5",
-      "tickers": "",
-      "positive": 0.7309,
-      "negative": 0.046251,
-      "neutral": 0.222849,
-      "confidence": 0.7309
     },
     {
       "postid": 108132892112090,
@@ -124,6 +157,23 @@
       "confidence": 0.958494
     },
     {
+      "postid": 62865964612083,
+      "text": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins - Yahoo Finance",
+      "post_text": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-26",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbDI3ZktZNzdyRHgwRFZlYWxUQXhDUFc2ZmZxcTlPaEVRc0steXZvRU1Gc2JCdWlWclE5ZWJnZ3A0ejFLc3VEeWs0WkhRN3F4MTFhazJlc2NpMWxZNUZvZXFpTUFDcG5LUTBjdll4RVNDYUtSY2xDYWphekRfUGdIWnlNc2dxSHhXUlRaVA?oc=5",
+      "tickers": "",
+      "positive": 0.087723,
+      "negative": 0.015951,
+      "neutral": 0.896327,
+      "confidence": 0.896327
+    },
+    {
       "postid": 21458075111289,
       "text": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity. - Nasdaq",
       "post_text": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity. Nasdaq",
@@ -141,21 +191,21 @@
       "confidence": 0.963927
     },
     {
-      "postid": 17899967600833,
-      "text": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs - Nasdaq",
-      "post_text": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs Nasdaq",
+      "postid": 9432839566911,
+      "text": "Goldman Sachs says these stocks are too attractive to ignore in 2027 - CNBC",
+      "post_text": "Goldman Sachs says these stocks are too attractive to ignore in 2027 CNBC",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-26",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3k4ZVptNHExTTlXbTc5LXBSYjJjVG1qMGljZk4xVGFPUkdBRWQ2TEhLN2FLSU8xM1hSdWtsMUxQcW5xWmpHRS1ucG1IUk9MMGNNTXFldGJJSTc2M3pTR3kyaDdMYktPbnhuODBsYlhxMkxFV3hrMlZUNkJXT2dqT1RVbXFxMzludnRuVVNiQVd0ZEQ4RnB6Y0V1a0xEM0MyektrdTJmRQ?oc=5",
-      "tickers": "",
-      "positive": 0.055671,
-      "negative": 0.475511,
-      "neutral": 0.468818,
-      "confidence": 0.475511
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0tQWlYQUtUaFBxMW5FaXFTdmF5QVBoNmNUVmJ6enBwOUR3SmpQdEdOdTdmdmp6SGREUzFEYUpCTGtDdURGN3BTLXIydVVCR2ZGQWZlMUp0NVRiQkhDY0ljMEhXT3k1XzRRNTE2ZEpianBRWWt5bllKOGM0bw?oc=5",
+      "tickers": "GS",
+      "positive": 0.675825,
+      "negative": 0.151144,
+      "neutral": 0.173031,
+      "confidence": 0.675825
     },
     {
       "postid": 280779562684566,
@@ -173,6 +223,23 @@
       "negative": 0.239707,
       "neutral": 0.563006,
       "confidence": 0.563006
+    },
+    {
+      "postid": 270912503033051,
+      "text": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide - Nasdaq",
+      "post_text": "If a Stock Market Crash Is Coming, These 3 Healthcare Stocks Are the Smartest Places to Hide Nasdaq",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-25",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Nasdaq",
+      "source_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU0dtY3lWRHJ1QVRkMUpzaEJSM0xnQ2VzZDFZZk1NYWxkcVNRZXRZY1ZZak15RDA3QjZtbmN4M3ZneTUzV25jUmtaODQtVURlWlE2WEtDSnlXUEM0WXhQVEVYRjUwNG5CcV92TDlSakJ5cmNYNHBHUmxGaTNSaDdPX09uSlBuZ0s4T0NFRWpQV25zVTFPNXk2MzZLeThHaklMdUdLeFUwS2F4MFcwTDdZNQ?oc=5",
+      "tickers": "",
+      "positive": 0.557536,
+      "negative": 0.014492,
+      "neutral": 0.427972,
+      "confidence": 0.557536
     },
     {
       "postid": 268898090722719,
@@ -243,23 +310,6 @@
       "confidence": 0.96824
     },
     {
-      "postid": 173267385895904,
-      "text": "12 Days of Christmas? 12 Stocks That Are Gifts for 2027. - Barron's",
-      "post_text": "12 Days of Christmas? 12 Stocks That Are Gifts for 2027. Barron's",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-25",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Barron's",
-      "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOTdwbGNfSWVndkRKd004bG9ZNGRVdW9QRWNSTUEyZWFkeVlYSzZ2Y29DVWJyMDFWVDdyajN3QktuT3NzbVNrUjl4YkRQVmhRR1VSWl9rUEFra1g4TlN4UzhacUF2N2hScTdHSF9laDBBRk9NM2lyVUVJcTA0UHdTN093Zw?oc=5",
-      "tickers": "",
-      "positive": 0.007269,
-      "negative": 0.005979,
-      "neutral": 0.986752,
-      "confidence": 0.986752
-    },
-    {
       "postid": 136167736913485,
       "text": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment - CNBC",
       "post_text": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment CNBC",
@@ -324,25 +374,25 @@
       "tickers": "",
       "positive": 0.080476,
       "negative": 0.040459,
-      "neutral": 0.879065,
-      "confidence": 0.879065
+      "neutral": 0.879066,
+      "confidence": 0.879066
     },
     {
-      "postid": 100074769924148,
-      "text": "AT&T (T) Stock Looks Like A Bargain On Earnings - Yahoo Finance",
-      "post_text": "AT&T (T) Stock Looks Like A Bargain On Earnings Yahoo Finance",
+      "postid": 101582609599341,
+      "text": "The 3 Best Stocks to Buy Before the New Year - Yahoo Finance",
+      "post_text": "The 3 Best Stocks to Buy Before the New Year Yahoo Finance",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-25",
       "source": "google_news",
       "source_name": "Google News",
       "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWRDME02ZUZNU280dGFNb21qMDVKYkE3ZVFUZ2tEdUEtQXhaWFdYSV85TEJ1d3hOSVhkZm5DNmlHSWJEaEJUX3Jpd1NPY1RkZ1B4TC1YaldVUDVRb1NVb3UyVjVRc1NuN0JvQjE2M1ZFVldJR0FiSWlmdHNydXhlbk5mdmF4NzE5a19UMHVyclZ5UQ?oc=5",
-      "tickers": "T",
-      "positive": 0.917754,
-      "negative": 0.015972,
-      "neutral": 0.066274,
-      "confidence": 0.917754
+      "source_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOS16YTNWYVIwUWdJNW51WlVjRS11ZXJDeUYwQVlORW1KcGFVZTNuRHJZckN5N1RVd0NhMDRLb3d4QVpvZm4zWW0zeTB5bjlpOGJ5M042bFEteXYtOVAwSjB0aVpYaktweUoyNENsRXhZVWp6SGs3TExfTzVpZVBLS2lNY2FuWG5tZFE?oc=5",
+      "tickers": "",
+      "positive": 0.797796,
+      "negative": 0.017214,
+      "neutral": 0.18499,
+      "confidence": 0.797796
     },
     {
       "postid": 79726298792236,
@@ -392,25 +442,42 @@
       "tickers": "",
       "positive": 0.577994,
       "negative": 0.062473,
-      "neutral": 0.359534,
+      "neutral": 0.359533,
       "confidence": 0.577994
     },
     {
-      "postid": 261192741513118,
-      "text": "Garmin (GRMN) Laps the Stock Market: Here's Why - Nasdaq",
-      "post_text": "Garmin (GRMN) Laps the Stock Market: Here's Why Nasdaq",
+      "postid": 254543313374205,
+      "text": "Santa Rally remains on track as China trade truce boosts stocks globally - Fortune",
+      "post_text": "Santa Rally remains on track as China trade truce boosts stocks globally Fortune",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-24",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5oU2MyeTVCTl9DLXhJOFVyNW5nTjlxQ0Q2aHdDLVF1V1kzSUx3LXJIamxCdFhwWHhOV0tKSUxrVlVUMnhyRFd1N1IxOFBncVRnd0FobGxhbzNsTXJDbHNrMnlfb0FoRVFkLXpkWm54emZianAzQWF6S1hDWC1Tdw?oc=5",
+      "publisher": "Fortune",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjNKUUN0Y1hpYnQ2Y2E0S1dmbDY1a01vUENac2RaYnhPN3dza1pqZ3RuMl9sbDhERlRFTDNCMHVrWEhmUFRlZTRBQ0o0YzA4T25ncEM2M0ZUQTNvR21oellWVjlDU3dLM3d5dWV1d0ZRdDV6T01kOXdPQkU2TEpXWDljQmJxVUJUYXVKTWd2SUZsWFgzck0zLUFXZ1V2NjYzQmp3aHpYUQ?oc=5",
       "tickers": "",
-      "positive": 0.013667,
-      "negative": 0.012768,
-      "neutral": 0.973565,
-      "confidence": 0.973565
+      "positive": 0.966222,
+      "negative": 0.009188,
+      "neutral": 0.02459,
+      "confidence": 0.966222
+    },
+    {
+      "postid": 237742798923227,
+      "text": "Stocks Rise After U.S., China Extend Trade Truce - WSJ",
+      "post_text": "Stocks Rise After U.S., China Extend Trade Truce WSJ",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "WSJ",
+      "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+      "tickers": "",
+      "positive": 0.971335,
+      "negative": 0.011971,
+      "neutral": 0.016693,
+      "confidence": 0.971335
     },
     {
       "postid": 227467308088817,
@@ -428,23 +495,6 @@
       "negative": 0.00513,
       "neutral": 0.987494,
       "confidence": 0.987494
-    },
-    {
-      "postid": 222504633818788,
-      "text": "One Quarter, Three Clues: What GXO Logistics' Earnings Reveal - Nasdaq",
-      "post_text": "One Quarter, Three Clues: What GXO Logistics' Earnings Reveal Nasdaq",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-24",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWhodDVLQk1QV1E5NFF0RGlVOVp6TVJjRGEzVUJaMUxTdXIwa015Z1RFbmxhSFcyeElTMUdJNVdzOWZwN0Z6SW1fQzk3QkZmWEZqTzRPTTMzRmlxczh5NXE1YUhDTGJwY3A1cU1DMUMybzc3dk9LdlNMTEpkR2Z0M2xYLWxETGFYX1dOU09fVldRT2dP?oc=5",
-      "tickers": "",
-      "positive": 0.010528,
-      "negative": 0.008792,
-      "neutral": 0.98068,
-      "confidence": 0.98068
     },
     {
       "postid": 220979473636764,
@@ -481,6 +531,23 @@
       "confidence": 0.97221
     },
     {
+      "postid": 210860582828788,
+      "text": "AstraZeneca and 5 Other Biotech Stocks That Are Worth a Hard Look - Barron's",
+      "post_text": "AstraZeneca and 5 Other Biotech Stocks That Are Worth a Hard Look Barron's",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Barron's",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjZHRzVEYzJvYTRmTTY4dzJFZE8wWVM3a2txMTNrb3h3WUo3aHFoWGpack9FTXBGNEdUMllMR3NQV3doRU1kWVNmTmRteEZ4Vk0wT3o1VFdMaXZjSTZLU0c3Ul9kQmRrdUtkTVhEbXRMejU2cHJ4cHJmSV9xUjRGams2eWdXREE0ZE1VbGNmUXZ4Q2c?oc=5",
+      "tickers": "",
+      "positive": 0.066065,
+      "negative": 0.274381,
+      "neutral": 0.659555,
+      "confidence": 0.659555
+    },
+    {
       "postid": 210513618628851,
       "text": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever - The Motley Fool",
       "post_text": "2 Fantastic Dividend Stocks to Buy Ahead of 2027 and Hold Forever The Motley Fool",
@@ -515,23 +582,6 @@
       "confidence": 0.979352
     },
     {
-      "postid": 204901301942849,
-      "text": "Our top 10 things to watch in the stock market Thursday - CNBC",
-      "post_text": "Our top 10 things to watch in the stock market Thursday CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-24",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2VsUWJaQUltSVJobzJjNktMWGJBSmNqTXlidWt6VkNwZGlRTGpDMk1QVC1nUHlMUzVTY1daN2h2WkQwYzBJNzVUemhIel9pazc5VzZsZjhacUx5TmJyMVhUZkVmM0pseDFVdjg5RElDa3IxdXVzSnFPd0NZTGZOU1pQb0FmN2lOMGJDMUZPSzFWbzR1SS1KdG1CUzhBR1UzM1JkdGs1YkF4QQ?oc=5",
-      "tickers": "",
-      "positive": 0.161438,
-      "negative": 0.010074,
-      "neutral": 0.828488,
-      "confidence": 0.828488
-    },
-    {
       "postid": 198122465889346,
       "text": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down - CNBC",
       "post_text": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down CNBC",
@@ -549,38 +599,55 @@
       "confidence": 0.629284
     },
     {
-      "postid": 192688298549007,
-      "text": "Asian stocks track Wall Street higher as tech enjoys bounce - AFP.com",
-      "post_text": "Asian stocks track Wall Street higher as tech enjoys bounce AFP.com",
+      "postid": 158429384586479,
+      "text": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
+      "post_text": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap Bloomberg.com",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-24",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "AFP.com",
-      "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbUFUUm5JTEZvZjAxMzRTZ1ZrMnA3ZzdrNDZETzNsQ2xuQUFzM0dLN2tTUVV2YW1JRmRxMHFCVS0xcENCMHRqelI0ZkdHUmVDUHZpTWN2c0xFeGc1WkQwa3N6V2Fxc3U3MVdyQndBaG03RzdwOHRHWXZSbVRZRDBFckx3QVBCQQ?oc=5",
+      "publisher": "Bloomberg.com",
+      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
       "tickers": "",
-      "positive": 0.965073,
-      "negative": 0.014587,
-      "neutral": 0.02034,
-      "confidence": 0.965073
+      "positive": 0.919264,
+      "negative": 0.018615,
+      "neutral": 0.062121,
+      "confidence": 0.919264
     },
     {
-      "postid": 150148628792391,
-      "text": "Stock Market News for Dec 24, 2026 - Nasdaq",
-      "post_text": "Stock Market News for Dec 24, 2026 Nasdaq",
+      "postid": 155208966136704,
+      "text": "Earnings Calendar and Analysis for This Week - Yahoo Finance",
+      "post_text": "Earnings Calendar and Analysis for This Week Yahoo Finance",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-24",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rbFZQNFl2OUczV2ZHZ0dDVFdLVUppUVV4NFV2b2d2STN5ay0zbnlDaWtRS0QtNF9DZHJFTGZvcE1qUkcxUUVzMVZtVXJJMGZZZjc1SUFDVTcyMnNHOGl6VDlLVGVrVElPQnpQVVp3?oc=5",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObERWb3J6WkNFaktWLUdJSFc5NldRblBMcGd5ZDlUaGVHeHhpcXd6WndUR05lcW9sOWQ2RDY5TVUtVFNQSkFQRUs0QnhwWG5PemJVMU9aVVlVczFXdm9WY2o5aElhYUgtdFdSWnJxb0lZRUdHWW9CUF9MSnBzS3VlMTd5dUFULVdBQnBzZGRJSm9WY0ZwX2Mxc3RjcXFNQXNjVzN3?oc=5",
       "tickers": "",
-      "positive": 0.012779,
-      "negative": 0.017225,
-      "neutral": 0.969995,
-      "confidence": 0.969995
+      "positive": 0.005353,
+      "negative": 0.00876,
+      "neutral": 0.985887,
+      "confidence": 0.985887
+    },
+    {
+      "postid": 142014434034206,
+      "text": "Stock Market News for Dec 24, 2026 - Yahoo Finance",
+      "post_text": "Stock Market News for Dec 24, 2026 Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDBSLTYzSjFxVVlhZmFCSWdrVmx4cjBYemk4VFBjQUlFbzdlSDRVOVdoMFRqSDJ4UG1LRzlNLWxnV1FPNVhaaFRYMEVmY3J1bmlZSDhpZzMzdHFiTnNEY1lmaDJpQUc4bXhReHhSLXlTSUZVMHE1ckhfdnB6MW05NkM3Z3p2bkxqNWF3dUphdDZad2M?oc=5",
+      "tickers": "",
+      "positive": 0.017328,
+      "negative": 0.01634,
+      "neutral": 0.966332,
+      "confidence": 0.966332
     },
     {
       "postid": 129788235330569,
@@ -617,21 +684,21 @@
       "confidence": 0.986524
     },
     {
-      "postid": 126990571125709,
-      "text": "3 Key Takeaways From LivaNova's Q3 Earnings Call - Nasdaq",
-      "post_text": "3 Key Takeaways From LivaNova's Q3 Earnings Call Nasdaq",
+      "postid": 122645025753795,
+      "text": "US Stocks Rise to the Finish of a Second Straight Winning Week - U.S. News & World Report",
+      "post_text": "US Stocks Rise to the Finish of a Second Straight Winning Week U.S. News & World Report",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-24",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "Nasdaq",
-      "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUdDBOYWhqU25aRmxYWVl5UVhjeVR6M3lrRF9Fd0piaDR1MUEwalNvSTVLLUYxYTFyWlp5U0diaVFRN1ZlLUxFNms0VkJ6YU5hdVJiRWV6NmhyM0FNOGl3aXN1QW1nWHRfU0dhU3lvQmZQSUFzd3QxUWwtTWZzYms?oc=5",
+      "publisher": "U.S. News & World Report",
+      "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOc1Vnc2M4QzZwRzlpbVFRTWNlM29YLXF1UUY1bmU1cS0tWHNkTmQza1BRbEI1Q2NXZVhPVUdKTTk5OWpqM1VPekNhX1FCMnBlVzhydUdOdzFoUE9kVkN3UjBuSVZIQjhmX3UyZk4yU01hOFVBM196Slc1RGhWOTJJTG0yczRmRFdDQ09UNi12Y3ItTUktR25tMEJleDMtNnRxSlc1ZFJuSTFINkdzaWxER2FfWmU2WXZYMkVnalJYRnpWOUJ5aGRrRHhIWTl6YXBQWGc?oc=5",
       "tickers": "",
-      "positive": 0.124511,
-      "negative": 0.05928,
-      "neutral": 0.816209,
-      "confidence": 0.816209
+      "positive": 0.973969,
+      "negative": 0.012124,
+      "neutral": 0.013907,
+      "confidence": 0.973969
     },
     {
       "postid": 96216896626913,
@@ -702,6 +769,23 @@
       "confidence": 0.96046
     },
     {
+      "postid": 33392031998603,
+      "text": "Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News",
+      "post_text": "Investors feel holiday cheer, lifting stocks. But how long will the good times last? CBS News",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-24",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CBS News",
+      "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tWFRxY3BRTVlGMDFSR3pGVWNENjlCbzRKUlVOdFF3RnNnLTJsV1JSR2JENWRNSW5GY0hEQjRQc1U3SWp4WGE1YVZta0wwdjd1MTN0Z1pKelRieUlnVk9FVkFKblZzOXhTX3o4MXZfZUthVzA?oc=5",
+      "tickers": "",
+      "positive": 0.833469,
+      "negative": 0.012033,
+      "neutral": 0.154498,
+      "confidence": 0.833469
+    },
+    {
       "postid": 30975491377255,
       "text": "5 “Forever Income” Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter - Yahoo Finance",
       "post_text": "5 “Forever Income” Dividend Stocks Yielding Over 4% That Keep Paying Retirees Every Quarter Yahoo Finance",
@@ -730,10 +814,10 @@
       "publisher": "Barron's",
       "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUIwdHRLNm5SZzRYZ2xZX0J5TlZMajNsSzBhWGZUUExpR0U1NEQwT3FQVnhOSll1Q1kzZ0dvdnR2LWJuNllucFJTbmhxS2hfN1RxbndPV0stbmZFWHRlTkVxUU5fQm5HZFdNaVJ1SE5ZQzgxS0JXa1BSeElIeTVzd1FaUHpmQjNob2pHS3N5N25MeDZ1N2Z4dg?oc=5",
       "tickers": "",
-      "positive": 0.07997,
-      "negative": 0.586256,
+      "positive": 0.079971,
+      "negative": 0.586255,
       "neutral": 0.333774,
-      "confidence": 0.586256
+      "confidence": 0.586255
     },
     {
       "postid": 268006397534006,
@@ -787,6 +871,23 @@
       "confidence": 0.911647
     },
     {
+      "postid": 243974576990831,
+      "text": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027. - The Motley Fool",
+      "post_text": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027. The Motley Fool",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-23",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "The Motley Fool",
+      "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlF2UlBvOGFZMzhCTzhURERKMzY0T3l3bDhzb0I0ajcyYXlWYXlscTZ5LVNDVTEwMmNRcFlGa21SRUdtaUVvczlabVFMNzY2aDFEaHRQY0JIajA0d1lWLVpTbnNNM2t3bWJLcy1uUGFHeHp0Z0E0Wl9aTUtIQ3NTRHhTRGhENmMzcDRCLTVyekhaNkktTHVSTnI3SHQ?oc=5",
+      "tickers": "",
+      "positive": 0.360321,
+      "negative": 0.029648,
+      "neutral": 0.61003,
+      "confidence": 0.61003
+    },
+    {
       "postid": 235510157114999,
       "text": "The 3 Best Comeback Stocks to Buy for 2027 - Yahoo Finance",
       "post_text": "The 3 Best Comeback Stocks to Buy for 2027 Yahoo Finance",
@@ -821,6 +922,23 @@
       "confidence": 0.887069
     },
     {
+      "postid": 222352509635658,
+      "text": "My Top Dividend Stocks to Buy for 2027 - Yahoo Finance",
+      "post_text": "My Top Dividend Stocks to Buy for 2027 Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-23",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWRNeWU3VHdkWTUwTkpQNVZVVUszMmtyckF1amlRblRHM3JQRnZydzBsVTVQV3J0dG9xTE00WW1LM0lUbmgxWnFpc1ppQzVuMDR0OWdMdXRsaUQxNzV5YkhiUlRZQzZ6XzRqQWs1X0U1YUUyUVNYU0xWNDJEanp5ZE9jNW9Kal9GMDNQc3ZSQjdLMjZvN1Uyeg?oc=5",
+      "tickers": "",
+      "positive": 0.026288,
+      "negative": 0.00575,
+      "neutral": 0.967962,
+      "confidence": 0.967962
+    },
+    {
       "postid": 209096937634461,
       "text": "5 Next Generation Stocks to Buy According to Hedge Funds - Yahoo Finance",
       "post_text": "5 Next Generation Stocks to Buy According to Hedge Funds Yahoo Finance",
@@ -849,27 +967,10 @@
       "publisher": "Seeking Alpha",
       "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdGxJd1BQdjU5OUtDQ3loQTh2b0hLQmRWYkYxMjh6OFFRakJkQzJ1eEphZFh2endQaEJBSHNiZGR0d3p5MV9kUm9RU1RxdTVnQVlLVlpsZEdiTWMyRFdoLTdWc2Z1azg2dGlHMTZYbGI2VGd0cEpyMTJyMzRhQ0Q5a2tBSTlla210U2NSQXhmUF9TcjRRbzhWYS1EbzltU1AzSGc?oc=5",
       "tickers": "",
-      "positive": 0.498909,
+      "positive": 0.49891,
       "negative": 0.024466,
-      "neutral": 0.476625,
-      "confidence": 0.498909
-    },
-    {
-      "postid": 158429384586479,
-      "text": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap - Bloomberg.com",
-      "post_text": "S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap Bloomberg.com",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-23",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Bloomberg.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTJIQ2ptaVhfYXUtMWV4dkpWVU5QTWlCejMwb1k4N1FXWnBpb1FpMXFOUTVIS3B1R1RWRTZBWERmSi0wZ0RpUHpMYnFMYnkyRWZJMktwbUdMWTYyeE82ektfYy04N2dveXJLM1dfbkYwQjN4eFhwcll4akg2NFpnam9wbXdHUU13RU1wYVM3VWh2S05n?oc=5",
-      "tickers": "",
-      "positive": 0.919264,
-      "negative": 0.018615,
-      "neutral": 0.062121,
-      "confidence": 0.919264
+      "neutral": 0.476624,
+      "confidence": 0.49891
     },
     {
       "postid": 154049215711506,
@@ -919,42 +1020,8 @@
       "tickers": "",
       "positive": 0.854156,
       "negative": 0.014691,
-      "neutral": 0.131153,
+      "neutral": 0.131152,
       "confidence": 0.854156
-    },
-    {
-      "postid": 91246832596024,
-      "text": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound - Yahoo Finance",
-      "post_text": "5 Best AI Stocks to Buy for 2027 as Michael Burry Bets on an Nvidia Rebound Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-23",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnZnM0U5UGlBVVRLV1JPYTZMYmY4LU96X25RLVFfMWFMelF2LTlDUzZKNWFXYk52OUtBQ2dMSmVUYzF4Rjk0U0Y3N3dwY0FMZ2RoTXcxUlZoTFZSS3R6ZWtyQWNJN3hOVVRibnNQdnNOd3oyNjRBUG9lbDBuT19NTU9vQ2hHd3RDTGxEU19R?oc=5",
-      "tickers": "NVDA",
-      "positive": 0.901126,
-      "negative": 0.021083,
-      "neutral": 0.077792,
-      "confidence": 0.901126
-    },
-    {
-      "postid": 78337660228399,
-      "text": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds - Yahoo Finance",
-      "post_text": "5 Best NYSE Penny Stocks to Buy According to Hedge Funds Yahoo Finance",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-23",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance",
-      "source_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd3c2SDh2aGRDckdzSFJIcTdET1lNbTlsWkFQLTExZG5xYi1iemxYVWZid01zTUl2OFJETTlQb2g2SWxfd3hkR1lQUTFyMFNjclNGU0tvWVNtWGo2aFZiSXN4WnFQZlVDSWZ3Z2cxcGo5U01DaENnZXFNdHFJaWV4YmdoQXVYYW5LT09laUhIZ2xwWmc?oc=5",
-      "tickers": "",
-      "positive": 0.501641,
-      "negative": 0.027499,
-      "neutral": 0.47086,
-      "confidence": 0.501641
     },
     {
       "postid": 61269179528539,
@@ -987,7 +1054,7 @@
       "tickers": "",
       "positive": 0.011639,
       "negative": 0.698916,
-      "neutral": 0.289445,
+      "neutral": 0.289446,
       "confidence": 0.698916
     },
     {
@@ -1023,23 +1090,6 @@
       "negative": 0.008829,
       "neutral": 0.985883,
       "confidence": 0.985883
-    },
-    {
-      "postid": 50407149208476,
-      "text": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation - AFP.com",
-      "post_text": "US stocks rise, stoking 'Santa Claus rally' hopes despite high inflation AFP.com",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-23",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "AFP.com",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVpkTUxGY0NIWEd0eFBfRjJFb0p3anNLazV3cmgxbWlOZklZNkVrdGljbC1xM01ocFZ0cm51WU8yMGt2NHFGa1hvWjA4M2pzNjlQbC1mTVEwXzVpUHJubEJBQ1JBZUVJT3RLdXRteWY4Tnp2SjVrOFJMTU9Iem1KMlNhRDJSSlRzcmxUZTRGdGR3RFpVOWpF?oc=5",
-      "tickers": "",
-      "positive": 0.968248,
-      "negative": 0.014837,
-      "neutral": 0.016915,
-      "confidence": 0.968248
     },
     {
       "postid": 38236993790387,
@@ -1087,7 +1137,7 @@
       "publisher": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSmE1RjVHOUlibmRpQWNpdjFMZEd4bm9tcW5Yd3lDWGxCRnEwU05Tc0F4azZZZE9iZVpna0xMTURYcG80dzRZMWtxV0QzMDdleG0yTTIxM3RoSmNXck45M1hmdFBFVkMwMFR4NWdkeFpSOFA3YWZCUkZiMFlfMnNxd05idkRIeFFsZXdHcW9Pa3ZnM2VSRlJvQnpHcTFXYkd1cXpzaF9SSkhxQVZOWjFZQTZpektoZw?oc=5",
       "tickers": "",
-      "positive": 0.381294,
+      "positive": 0.381293,
       "negative": 0.008622,
       "neutral": 0.610085,
       "confidence": 0.610085
@@ -1206,10 +1256,10 @@
       "publisher": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN3pwaUMydHBnb1ZKQmh2NlBaTlRzR3lMdTBfN3dLUS1oVzNadTZZOFRGMHdZekVfbTF2dVNuaUNXWmdZOUtaOHpQaUl1eklNMXVILWVDOTJaQWJYWHRnSkJoNjZ6LVg3VW5iMVh1OWo3WVlCXzdsVV81QnMzSy1nVHNic3VGZjVEc3piblpmdDB2ODk1anRWRjhCcDAtaUhzWEQ4dkVYdkZtQWRGMEk2SkV4SV9NQQ?oc=5",
       "tickers": "",
-      "positive": 0.395849,
+      "positive": 0.39585,
       "negative": 0.00882,
-      "neutral": 0.595332,
-      "confidence": 0.595332
+      "neutral": 0.595331,
+      "confidence": 0.595331
     },
     {
       "postid": 204585681735006,
@@ -1229,21 +1279,21 @@
       "confidence": 0.58193
     },
     {
-      "postid": 182431867147631,
-      "text": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
-      "post_text": "Chip stocks fall after House passes bill tightening AI export controls CNBC",
+      "postid": 156520210331827,
+      "text": "December is usually a strong month for stocks. This year, it may hinge on a Santa Claus rally - Chase Bank",
+      "post_text": "December is usually a strong month for stocks. This year, it may hinge on a Santa Claus rally Chase Bank",
       "score": 0,
       "upvote_ratio": 0,
       "creation": "2026-12-22",
       "source": "google_news",
       "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDM?oc=5",
+      "publisher": "Chase Bank",
+      "source_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaG1JNjBXbk5tNWhQNXlfa0tBc0NZNDdSQjFWMkZSUW1oRXpEanV4djg5MndsTkRNYVdSeDl5Y3A4dUMzeEx0WWdiVjZlbGpXRjZBX1ZJNm9Pc0VFLWZuZ3VoRWplSkU2Y1FURG1sbGZsbnNUa3R4dGNmaGxuZWVzNEhXY1B4ZEphbjJYeHNFT1lDblQtNlBkZWRpRmZFSWNIVWktOTk3b3BGSkZpUHRBZEtnamlYbHBNaTk5LXFYNWVYOHBWQVI5UXV3bmF5OTY3ZzNERUhPbw?oc=5",
       "tickers": "",
-      "positive": 0.029337,
-      "negative": 0.949455,
-      "neutral": 0.021207,
-      "confidence": 0.949455
+      "positive": 0.964394,
+      "negative": 0.009323,
+      "neutral": 0.026283,
+      "confidence": 0.964394
     },
     {
       "postid": 156014394167763,
@@ -1259,7 +1309,7 @@
       "tickers": "",
       "positive": 0.512679,
       "negative": 0.008168,
-      "neutral": 0.479153,
+      "neutral": 0.479154,
       "confidence": 0.512679
     },
     {
@@ -1278,6 +1328,23 @@
       "negative": 0.867755,
       "neutral": 0.101858,
       "confidence": 0.867755
+    },
+    {
+      "postid": 130227110625949,
+      "text": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+      "post_text": "Chip stocks fall after House passes bill tightening AI export controls CNBC",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-22",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "CNBC",
+      "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+      "tickers": "",
+      "positive": 0.029337,
+      "negative": 0.949456,
+      "neutral": 0.021207,
+      "confidence": 0.949456
     },
     {
       "postid": 87293707809964,
@@ -1344,7 +1411,7 @@
       "tickers": "NVDA",
       "positive": 0.029807,
       "negative": 0.65796,
-      "neutral": 0.312234,
+      "neutral": 0.312233,
       "confidence": 0.65796
     },
     {
@@ -1359,10 +1426,10 @@
       "publisher": "The Motley Fool",
       "source_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSUkwQXhSMFQxUVdsTHJHUk5hMUt0YTZycEFXcFl6QVFJcjEzellTMG9abUw1eDFxc0VFR2o3SFFPZzZCVnBaU0lyNi1tM3RtN0F0T2pqazJldUppbWlQZ0JhVVRTWUJNQ2xyd19HOENLYzRaQ0ZVSXk0Y0JzZzNkLUJWcVRabGVBczRmc0VLQ1Z1NDJkRHNVcEx1U052ZVNXWC1ZdHNsWENUTmdteVctV3RGOG9ZUQ?oc=5",
       "tickers": "",
-      "positive": 0.368691,
+      "positive": 0.368692,
       "negative": 0.008662,
-      "neutral": 0.622647,
-      "confidence": 0.622647
+      "neutral": 0.622646,
+      "confidence": 0.622646
     },
     {
       "postid": 42166284644865,
@@ -1412,7 +1479,7 @@
       "tickers": "",
       "positive": 0.033686,
       "negative": 0.636795,
-      "neutral": 0.329519,
+      "neutral": 0.329518,
       "confidence": 0.636795
     },
     {
@@ -1433,23 +1500,6 @@
       "confidence": 0.973642
     },
     {
-      "postid": 174963907770974,
-      "text": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them - CNBC",
-      "post_text": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-21",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbGxLd2J3OTVFSEZyemthNElsSXM0cENISzVuOXIwSE8zNHJmRnVGRlNkWVk1dVpaUU1JcTV4SHlPN0JFUVFqclMtRnhhVkJQek56Q1JlTkJuN2pmQUtjSkZaTV8tRXltTHRoOUVxOEtRVnI4aW4yVkc2SU5Gb2VudERJczM1RzA2MUdJY0dEUlJ1WWw2M0R1a2xYdjJrcFRCYktRb3NOUDRTSlFhTDVybGs4TE9LZVZ0T3c?oc=5",
-      "tickers": "",
-      "positive": 0.022036,
-      "negative": 0.049832,
-      "neutral": 0.928132,
-      "confidence": 0.928132
-    },
-    {
       "postid": 148707964826522,
       "text": "20 Best Stocks To Buy Now For January 2027 - Forbes",
       "post_text": "20 Best Stocks To Buy Now For January 2027 Forbes",
@@ -1462,7 +1512,7 @@
       "source_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFRyQXI5cFVEOTVQNUY4eFRRQjlFemtwREk5Ukd3LXlhZXlTTFZ1dWJfandob0xaTnp0MDcycTNlR3A0ay1nRFZhWjAxd0JiVjhFUEJGWTZEZWNCS1k1eW41d2h3czh2dWRDSWRpNkdyM213dW56NlVDNTJJS0ExTVoxUGZfQmRoVWZZ?oc=5",
       "tickers": "",
       "positive": 0.652349,
-      "negative": 0.026526,
+      "negative": 0.026525,
       "neutral": 0.321125,
       "confidence": 0.652349
     },
@@ -1482,6 +1532,23 @@
       "negative": 0.91298,
       "neutral": 0.052792,
       "confidence": 0.91298
+    },
+    {
+      "postid": 103753327943393,
+      "text": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond - Yahoo Finance",
+      "post_text": "Best Blue-Chip Dividend Stocks to Buy for 2027 and Beyond Yahoo Finance",
+      "score": 0,
+      "upvote_ratio": 0,
+      "creation": "2026-12-21",
+      "source": "google_news",
+      "source_name": "Google News",
+      "publisher": "Yahoo Finance",
+      "source_url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFU2RHE2NXZuWUt3VnlNX0t1VE9TMlRHc0pIWkROYk5ON0RYRk40bENCMkVGMF9aMzJnZzRZb3RBV3NKRHVrMFlaMkVhczJpLUMzbVFiREVlZndudGlhdU50emZDRG9iZGhZVl8wUEpVTEtPeUZzRmMyVEF1UnRFSlJZd1V2Z0NFRGQ1Mkxla2lISHhWOHQ1dDVmNA?oc=5",
+      "tickers": "",
+      "positive": 0.262991,
+      "negative": 0.075685,
+      "neutral": 0.661324,
+      "confidence": 0.661324
     },
     {
       "postid": 92966021939803,
@@ -1550,23 +1617,6 @@
       "negative": 0.006858,
       "neutral": 0.954735,
       "confidence": 0.954735
-    },
-    {
-      "postid": 53823525650817,
-      "text": "Stock Market News for Dec 21, 2026 - Yahoo! Finance Canada",
-      "post_text": "Stock Market News for Dec 21, 2026 Yahoo! Finance Canada",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-21",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo! Finance Canada",
-      "source_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JMml4WEx0LVVmVVY2S2F1MVRUZ2d6Wk5jYWhOU1VhWWFSaHdiWGdGNEc4NEJEUlMwRmtTUndJTWVlaVM4VVV4cno1MGVPczgxY0JvM19SSXJfZmp5QWdEWlhFRVhWYUtTYWZobWJ1XzMtQ1V4VGFrY09hWHU3UQ?oc=5",
-      "tickers": "",
-      "positive": 0.014812,
-      "negative": 0.015217,
-      "neutral": 0.969971,
-      "confidence": 0.969971
     },
     {
       "postid": 46268616020374,
@@ -1654,40 +1704,6 @@
       "confidence": 0.935568
     },
     {
-      "postid": 180807132946698,
-      "text": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 - CNBC",
-      "post_text": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027 CNBC",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-20",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "CNBC",
-      "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fbExObm9ZT29nam80elJ0NmF0T3NNWHhkWDYyNEotOTZHVUlsWGhibWRBNksta0hSX1djLVM0Ry1IRVlrd20tdzg3dVNVbGdsNUNaenNOSUFYajBiOE1jNDE5UEtxNC1hUGstZ2FaMmxqRU5w0gF6QVVfeXFMTy1aVzREcFIzQkRZRC1HU2lqSTN3Y0FSQV9DczJ5MHpnRDFuYWd4LUtTUWR2ZnRBRFg2UWV2c1hERUI1RG9JUUVHVEpPaDJmV3hIN0Rkb0xSUzZGU2g0MExoamJlSWxWNUo0UFA3em1vY19jYTh6QU93b1E?oc=5",
-      "tickers": "",
-      "positive": 0.010968,
-      "negative": 0.004054,
-      "neutral": 0.984979,
-      "confidence": 0.984979
-    },
-    {
-      "postid": 145152429313718,
-      "text": "Here’s my stock market playbook for 2027 - Yahoo Finance UK",
-      "post_text": "Here’s my stock market playbook for 2027 Yahoo Finance UK",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-20",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "Yahoo Finance UK",
-      "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNllUbGpWWV9OdzZQOFpVem5NaVUxUHNERDZrWGhCYXBPNW85cmViRzVnQUxrQWZYTEExVnVjeDRNNmRwQnBGbnRkY2pXdWFBVFZTOTlXeExFQi1RTmt3WHZVd21uX0tsTmVNVHYyeUxMOV9YaG9JN3lpRlVlckdlNg?oc=5",
-      "tickers": "",
-      "positive": 0.010938,
-      "negative": 0.004378,
-      "neutral": 0.984684,
-      "confidence": 0.984684
-    },
-    {
       "postid": 45327317476707,
       "text": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. - The Motley Fool",
       "post_text": "These Are the Top 10 Largest Stocks in the S&P 500 Index. Here Are the 2 to Buy Right Now. The Motley Fool",
@@ -1705,23 +1721,6 @@
       "confidence": 0.846322
     },
     {
-      "postid": 37785876201876,
-      "text": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It. - WSJ",
-      "post_text": "I Gave a Team of AI Agents $1,000 to Trade Stocks. They Lost a Third of It. WSJ",
-      "score": 0,
-      "upvote_ratio": 0,
-      "creation": "2026-12-20",
-      "source": "google_news",
-      "source_name": "Google News",
-      "publisher": "WSJ",
-      "source_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQREQwczVyV2ZHTVlPc1VBSTM2SlRoMUlQLUktQ1QwN1k4d01rZ3JWWWFzcjJtMzltMjRZMmNXRWJpOXlfOEFzUmxVQ1g1OWNSdExySzIzc1RubTRVZTZCM0ZncGdqZWJwQ09ZTnVTeEVsSXlKVGFKWFU4d1JIQVRmbjlvTW5FOF9jOWotUWh6OUNrc1Voc0hv?oc=5",
-      "tickers": "",
-      "positive": 0.038251,
-      "negative": 0.899569,
-      "neutral": 0.06218,
-      "confidence": 0.899569
-    },
-    {
       "postid": 246152955162323,
       "text": "Nvidia deliberately kept GPU prices high through circular financing deals, report claims",
       "post_text": "submitted by /u/rhino910 to r/StockMarket [link] [comments]",
@@ -1734,7 +1733,7 @@
       "source_url": "https://www.reddit.com/r/StockMarket/comments/1xxqkww/nvidia_deliberately_kept_gpu_prices_high_through/",
       "tickers": "NVDA",
       "positive": 0.098867,
-      "negative": 0.112568,
+      "negative": 0.112569,
       "neutral": 0.788565,
       "confidence": 0.788565
     },
@@ -1785,9 +1784,9 @@
       "source_url": "https://www.reddit.com/r/StockMarket/comments/1xy0snq/another_dip/",
       "tickers": "",
       "positive": 0.168086,
-      "negative": 0.622599,
+      "negative": 0.622598,
       "neutral": 0.209315,
-      "confidence": 0.622599
+      "confidence": 0.622598
     },
     {
       "postid": 155172218547909,
@@ -1801,10 +1800,10 @@
       "publisher": "r/stocks",
       "source_url": "https://www.reddit.com/r/stocks/comments/1xxrrkb/breaking_trump_signals_support_for_jensen_huangs/",
       "tickers": "NVDA,AAPL",
-      "positive": 0.713696,
+      "positive": 0.713694,
       "negative": 0.023305,
-      "neutral": 0.262999,
-      "confidence": 0.713696
+      "neutral": 0.263001,
+      "confidence": 0.713694
     },
     {
       "postid": 149507710685068,
@@ -1887,7 +1886,7 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xxceyf/if_you_went_allin_on_a_random_sp_500_company_on/",
       "tickers": "AAPL",
       "positive": 0.020737,
-      "negative": 0.158187,
+      "negative": 0.158186,
       "neutral": 0.821076,
       "confidence": 0.821076
     },
@@ -2006,9 +2005,9 @@
       "source_url": "https://www.reddit.com/r/stocks/comments/1xw124v/instead_of_lowering_gpu_prices_former_nvidia_ceo/",
       "tickers": "NVDA,TSM",
       "positive": 0.270747,
-      "negative": 0.560394,
+      "negative": 0.560395,
       "neutral": 0.168859,
-      "confidence": 0.560394
+      "confidence": 0.560395
     },
     {
       "postid": 268102564005212,
@@ -2091,9 +2090,9 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xvs7mp/ceo_affairs_are_bullish/",
       "tickers": "",
       "positive": 0.04982,
-      "negative": 0.260811,
-      "neutral": 0.689369,
-      "confidence": 0.689369
+      "negative": 0.26081,
+      "neutral": 0.68937,
+      "confidence": 0.68937
     },
     {
       "postid": 77610899763073,
@@ -2109,8 +2108,8 @@
       "tickers": "NVDA",
       "positive": 0.009325,
       "negative": 0.087748,
-      "neutral": 0.902926,
-      "confidence": 0.902926
+      "neutral": 0.902927,
+      "confidence": 0.902927
     },
     {
       "postid": 68038711029045,
@@ -2245,8 +2244,8 @@
       "tickers": "",
       "positive": 0.015388,
       "negative": 0.013712,
-      "neutral": 0.9709,
-      "confidence": 0.9709
+      "neutral": 0.970899,
+      "confidence": 0.970899
     },
     {
       "postid": 225819913913231,
@@ -2483,7 +2482,7 @@
       "tickers": "NVDA",
       "positive": 0.04777,
       "negative": 0.716046,
-      "neutral": 0.236184,
+      "neutral": 0.236183,
       "confidence": 0.716046
     },
     {
@@ -2517,8 +2516,8 @@
       "tickers": "NVDA,INTC",
       "positive": 0.009436,
       "negative": 0.041619,
-      "neutral": 0.948945,
-      "confidence": 0.948945
+      "neutral": 0.948944,
+      "confidence": 0.948944
     },
     {
       "postid": 157927164844,
@@ -2652,9 +2651,9 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xuf5x9/shooters_shoot/",
       "tickers": "",
       "positive": 0.031163,
-      "negative": 0.076395,
-      "neutral": 0.892442,
-      "confidence": 0.892442
+      "negative": 0.076396,
+      "neutral": 0.892441,
+      "confidence": 0.892441
     },
     {
       "postid": 147926893836549,
@@ -2839,7 +2838,7 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xtzw2g/it_wasnt_me_ft_jensen/",
       "tickers": "",
       "positive": 0.008652,
-      "negative": 0.199933,
+      "negative": 0.199934,
       "neutral": 0.791414,
       "confidence": 0.791414
     },
@@ -2857,7 +2856,7 @@
       "tickers": "",
       "positive": 0.60951,
       "negative": 0.007962,
-      "neutral": 0.382527,
+      "neutral": 0.382528,
       "confidence": 0.60951
     },
     {
@@ -2874,8 +2873,8 @@
       "tickers": "",
       "positive": 0.076918,
       "negative": 0.006193,
-      "neutral": 0.916888,
-      "confidence": 0.916888
+      "neutral": 0.916889,
+      "confidence": 0.916889
     },
     {
       "postid": 37765416964804,
@@ -2975,9 +2974,9 @@
       "source_url": "https://www.reddit.com/r/stocks/comments/1xuddr7/nvidia_ceo_jensen_huang_is_stepping_down_as_ceo/",
       "tickers": "NVDA",
       "positive": 0.011295,
-      "negative": 0.26666,
-      "neutral": 0.722045,
-      "confidence": 0.722045
+      "negative": 0.266659,
+      "neutral": 0.722046,
+      "confidence": 0.722046
     },
     {
       "postid": 664420318012,
@@ -3010,8 +3009,8 @@
       "tickers": "",
       "positive": 0.159319,
       "negative": 0.00643,
-      "neutral": 0.834251,
-      "confidence": 0.834251
+      "neutral": 0.83425,
+      "confidence": 0.83425
     },
     {
       "postid": 257324630697409,
@@ -3076,10 +3075,10 @@
       "publisher": "r/wallstreetbets",
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xts8tm/its_been_a_good_year/",
       "tickers": "MA,MSFT,NVDA,V",
-      "positive": 0.810583,
+      "positive": 0.810584,
       "negative": 0.014621,
-      "neutral": 0.174796,
-      "confidence": 0.810583
+      "neutral": 0.174795,
+      "confidence": 0.810584
     },
     {
       "postid": 186597013022203,
@@ -3095,7 +3094,7 @@
       "tickers": "NVDA",
       "positive": 0.011511,
       "negative": 0.926476,
-      "neutral": 0.062012,
+      "neutral": 0.062013,
       "confidence": 0.926476
     },
     {
@@ -3111,7 +3110,7 @@
       "source_url": "https://www.reddit.com/r/wallstreetbets/comments/1xtxjmd/anyone_else_find_the_timing_of_these_jensen/",
       "tickers": "",
       "positive": 0.007551,
-      "negative": 0.015393,
+      "negative": 0.015394,
       "neutral": 0.977056,
       "confidence": 0.977056
     },
@@ -3145,9 +3144,9 @@
       "source_url": "https://www.reddit.com/r/stocks/comments/1xtvvn1/nvidia_stock_slides_after_nyt_report_alleges/",
       "tickers": "NVDA",
       "positive": 0.077176,
-      "negative": 0.87125,
+      "negative": 0.871251,
       "neutral": 0.051573,
-      "confidence": 0.87125
+      "confidence": 0.871251
     },
     {
       "postid": 103342944077037,
@@ -3214,8 +3213,8 @@
       "tickers": "",
       "positive": 0.09711,
       "negative": 0.230812,
-      "neutral": 0.672078,
-      "confidence": 0.672078
+      "neutral": 0.672077,
+      "confidence": 0.672077
     },
     {
       "postid": 31134173543282,
